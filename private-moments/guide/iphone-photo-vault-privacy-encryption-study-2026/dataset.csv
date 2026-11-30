@@ -1,0 +1,36 @@
+index,App,App Store ID,Media encryption disclosure,No account,Ad-free,Decoy,Encrypted backup or sync,Lifetime USD,Privacy label observed,Evidence note,Source URL
+0,Hide Photos: Secret Album,6812803369,AES-GCM,Y,Y,Y,Y,12.99,Not linked,US listing v2.2; optional encrypted iCloud sync and backup; analytics identifiers and usage; lifetime listed,https://apps.apple.com/us/app/id6812803369
+1,Obscura,6759755376,AES-256-GCM,Y,Y,Y,Y,U,No data collected,Separate vault can act as decoy; encrypted export; lifetime offered,https://apps.apple.com/us/app/id6759755376
+2,Keepsafe,510873505,Generic,U,N,U,U,U,U,Basic contains ads; premium removes ads; monthly and yearly plans named,https://apps.apple.com/us/app/id510873505
+3,Arca,6779157571,U,U,U,Y,Y,U,U,Separate decoy PIN and encrypted export to Files,https://apps.apple.com/us/app/id6779157571
+4,Photo Vault: Hide Pics Video,1532670722,iOS Data Protection,Y,U,U,Y,U,U,System file protection; password-protected export and optional encrypted iCloud copy,https://apps.apple.com/us/app/id1532670722
+5,Noxium,6824616093,AES-256-GCM,Y,U,Y,U,U,U,Free decoy; iCloud backup stated but encryption scope of backup not established in excerpt,https://apps.apple.com/us/app/id6824616093
+6,Offline Photo Vault,6786613308,U,U,U,U,U,U,U,Lifetime VIP offered; price not captured,https://apps.apple.com/us/app/id6786613308
+7,Safety Photo+Video Vault,464247997,Generic,U,U,Y,Y,U,U,On-device encryption before backup upload; decoy and separate album passwords,https://apps.apple.com/us/app/id464247997
+8,PhotoSafe,6756706482,Generic,Y,U,U,U,U,U,Offline use and on-device encryption described,https://apps.apple.com/us/app/id6756706482
+9,Secret Photo Vault: App Lock,951324809,U,U,U,Y,U,U,U,Premium decoy and local backup; lifetime offered,https://apps.apple.com/us/app/id951324809
+10,CAL,1455805579,Generic,U,U,U,Y,U,U,Files encrypted on device; Pro encrypted iCloud backup and sync,https://apps.apple.com/us/app/id1455805579
+11,Hide Photos & Videos: Vault,1360629260,ChaCha20-Poly1305,Y,Y,U,Y,U,U,Optional encrypted iCloud backup; Crashlytics disclosed,https://apps.apple.com/us/app/id1360629260
+12,Private Photo Vault - Pic Safe,417571834,U,U,U,Y,Y,U,U,Decoy password and encrypted cloud backup; local algorithm not established,https://apps.apple.com/us/app/id417571834
+13,Tuckaway,6785037716,Generic,U,U,U,U,U,U,Encrypted vault and individually locked folders described,https://apps.apple.com/us/app/id6785037716
+14,Photo Lock - Secret Vault,1470219979,U,U,U,Y,U,U,U,Decoy PIN; iCloud Drive backup; no explicit media cipher in excerpt,https://apps.apple.com/us/app/id1470219979
+15,Photo Vault: Hidden Calculator,6471875366,U,U,Y,Y,U,U,U,Offline viewing; premium decoy; iCloud sync not explicitly encrypted in excerpt,https://apps.apple.com/us/app/id6471875366
+16,Vaultaire,6758529311,AES-256-GCM,Y,Y,Y,U,U,U,Decoy vaults; Pro multi-device sync,https://apps.apple.com/us/app/id6758529311
+17,Hidlet,6829171375,U,U,U,U,U,U,U,Disguised icon; insufficient evidence for remaining fields,https://apps.apple.com/us/app/id6829171375
+18,Forevault,6825025294,AES-256-GCM,U,U,U,Y,49.99,Not linked,US listing v1.2; encrypted iCloud backup; optional usage statistics,https://apps.apple.com/us/app/id6825025294
+19,Photo Vault-Secret Calculator,1623151858,U,U,U,U,U,U,U,Separate album passwords stated,https://apps.apple.com/us/app/id1623151858
+20,Photo Enclave,6773193217,U,Y,U,U,U,U,U,Entirely offline and no registration stated,https://apps.apple.com/us/app/id6773193217
+21,Photo Lock - Hide Photos Album,1624870293,Generic,U,U,Y,U,U,U,Encrypted albums and fake passcode stated,https://apps.apple.com/us/app/id1624870293
+22,SPV - Secret Photo Vault,1449239240,U,U,U,U,U,U,U,Private storage described; insufficient feature evidence,https://apps.apple.com/us/app/id1449239240
+23,Secret Photo Vault Lock Photos,448033053,U,U,U,U,U,U,U,Device-only storage stated,https://apps.apple.com/us/app/id448033053
+24,Sealed,6817951455,AES-256-GCM,U,U,U,U,79.99,No data collected,Per-file keys; US description lists lifetime price,https://apps.apple.com/us/app/id6817951455
+25,LockMyPix,1491039513,U,U,U,U,U,U,U,Disguised icon stated; insufficient evidence in excerpt,https://apps.apple.com/us/app/id1491039513
+26,Private Photo Vault: Secret,6752824775,Generic,U,U,U,U,U,No data collected,Media encryption stated without algorithm; no cloud required,https://apps.apple.com/us/app/id6752824775
+27,Encamera,1639202616,Generic,U,U,U,U,U,U,Encrypted vault stated; camera capture described,https://apps.apple.com/us/app/id1639202616
+28,PV - Secret Photo Album,867586326,U,U,U,Y,U,U,U,Fake password; encrypted transfer does not establish storage encryption,https://apps.apple.com/us/app/id867586326
+29,Secret Photo Vault Album,1369062287,U,U,U,U,U,U,U,Private storage described; insufficient feature evidence,https://apps.apple.com/us/app/id1369062287
+30,Pic Safe + Secret Photo Vault,1485905983,U,U,U,U,U,U,U,Album PINs and break-in alerts stated,https://apps.apple.com/us/app/id1485905983
+31,Calculator Vault · Hide Photos,6746046819,AES-256,Y,U,Y,U,U,U,Separate decoy PIN; no sign-up; AES mode unspecified,https://apps.apple.com/us/app/id6746046819
+32,SnapVault,6761411379,AES-256-GCM,U,U,Y,Y,99.99,U,Fake PIN; encrypted sync; lifetime price in US description,https://apps.apple.com/us/app/id6761411379
+33,Zero Enclave,6832976447,Generic,U,Y,U,Y,U,U,Encrypted backup; panic wipe is not a decoy,https://apps.apple.com/us/app/id6832976447
+34,Sealby,6791335686,AES-256-GCM,Y,Y,U,U,U,U,Per-file encryption; no account; separate vaults but decoy not explicitly established,https://apps.apple.com/us/app/id6791335686
