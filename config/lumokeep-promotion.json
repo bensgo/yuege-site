@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "enabled": true,
+  "campaignId": "lumokeep_hidephotos_v1",
+  "target": {
+    "appStoreId": "6812803369",
+    "appStoreUrl": "https://apps.apple.com/app/id6812803369",
+    "providerToken": null
+  },
+  "placements": {
+    "free": {
+      "home": true,
+      "cleanup_success": true,
+      "settings": true
+    },
+    "pro": {
+      "home": false,
+      "cleanup_success": false,
+      "settings": true
+    }
+  },
+  "frequency": {
+    "cleanupDailyLimit": 1,
+    "dismissCooldownDays": 7
+  },
+  "cache": {
+    "maxAgeSeconds": 86400
+  },
+  "campaignTokens": {
+    "home": "lumokeep_home",
+    "cleanup_success": "lumokeep_cleanup",
+    "settings": "lumokeep_settings",
+    "pro_settings": "lumokeep_pro_settings"
+  },
+  "proOffer": {
+    "enabled": false,
+    "campaignId": "lumokeep_pro_001",
+    "offerCode": null,
+    "startsAt": null,
+    "expiresAt": null,
+    "showCountdown": true,
+    "prices": {},
+    "fallbackToAppStore": true
+  }
+}
