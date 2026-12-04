@@ -85,7 +85,7 @@
     {
       "id": "BUG-006",
       "type": "bug",
-      "status": "fixed",
+      "status": "in_progress",
       "title": {
         "en": "Prevent crashes when permanently deleting multiple large files",
         "zh-CN": "修复彻底删除多个大文件时异常崩溃"
@@ -95,15 +95,15 @@
         "zh-CN": "已修复一次性彻底删除多个大文件时可能触发的异常崩溃问题。"
       },
       "details": {
-        "en": "The issue has been fixed.",
-        "zh-CN": "问题已修复。"
+        "en": "Investigation and development are in progress.",
+        "zh-CN": "问题正在排查与修复中。"
       },
       "updatedAt": "2026-12-04",
       "releaseVersion": null,
-      "releaseStatus": "fixed",
+      "releaseStatus": "in_development",
       "releaseLabel": {
-        "en": "Fixed",
-        "zh-CN": "已修复"
+        "en": "In Development",
+        "zh-CN": "开发中"
       },
       "sortOrder": 0
     },
