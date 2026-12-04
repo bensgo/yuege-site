@@ -17,6 +17,16 @@
       "home": false,
       "cleanup_success": false,
       "settings": true
+    },
+    "free_lifetime_pro": {
+      "home": true,
+      "cleanup_success": true,
+      "settings": true
+    },
+    "unknown_pro": {
+      "home": false,
+      "cleanup_success": false,
+      "settings": true
     }
   },
   "frequency": {
@@ -40,6 +50,13 @@
     "expiresAt": null,
     "showCountdown": true,
     "prices": {},
-    "fallbackToAppStore": true
+    "fallbackToAppStore": true,
+    "eligibleMembershipTypes": [
+      "paid_pro"
+    ]
+  },
+  "membershipPolicy": {
+    "freeLifetimeUsesFreePlacements": true,
+    "unknownProUsesProPlacements": true
   }
 }
