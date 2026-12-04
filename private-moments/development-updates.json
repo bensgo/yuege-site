@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "app": "hide-photos",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-04",
   "privacyNote": {
     "en": "Only development updates are shown here. Private feedback and personal information are never published.",
     "zh-CN": "这里只展示问题修复与功能开发进度，不会公开用户反馈或个人信息。"
@@ -10,7 +10,7 @@
     {
       "id": "FEATURE-013",
       "type": "feature",
-      "status": "in_progress",
+      "status": "released",
       "title": {
         "en": "Easier moving and copying of items",
         "zh-CN": "更简洁地移动和复制项目"
@@ -20,15 +20,90 @@
         "zh-CN": "简化照片和视频在相册与文件夹之间的移动、复制操作，让导入后的内容整理更加方便。"
       },
       "details": {
-        "en": "In development. The target version and release date are not yet determined.",
-        "zh-CN": "开发中，目标版本与上线时间待定。"
+        "en": "Completed.",
+        "zh-CN": "已完成。"
       },
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-04",
+      "releaseVersion": null,
+      "releaseStatus": "released",
+      "releaseLabel": {
+        "en": "Completed",
+        "zh-CN": "已完成"
+      },
+      "sortOrder": 0
+    },
+    {
+      "id": "FEATURE-014",
+      "type": "feature",
+      "status": "in_progress",
+      "title": {
+        "en": "Per-item iCloud sync progress",
+        "zh-CN": "iCloud 同步显示单项上传进度"
+      },
+      "summary": {
+        "en": "Show an individual progress ring around each photo or video thumbnail while it is uploading to iCloud. The ring disappears only after CloudKit confirms that both the asset and its corresponding record have been committed.",
+        "zh-CN": "照片或视频上传 iCloud 时，在对应缩略图外圈显示独立进度；只有 CloudKit 确认文件及对应记录均已提交后，才自动隐藏进度环。"
+      },
+      "details": {
+        "en": "Paused or failed uploads keep their status visible, so users can identify items that still need attention.",
+        "zh-CN": "上传暂停或失败时保留对应状态，方便用户识别尚未完成同步的项目。"
+      },
+      "updatedAt": "2026-12-04",
       "releaseVersion": null,
       "releaseStatus": "in_development",
       "releaseLabel": {
         "en": "In Development",
         "zh-CN": "开发中"
+      },
+      "sortOrder": 0
+    },
+    {
+      "id": "FEATURE-015",
+      "type": "feature",
+      "status": "in_progress",
+      "title": {
+        "en": "Dynamic Island sync progress (iOS 26+)",
+        "zh-CN": "iOS 26 及以上支持灵动岛同步进度"
+      },
+      "summary": {
+        "en": "Display active iCloud synchronization progress in a Live Activity on the Dynamic Island for devices running iOS 26 or later.",
+        "zh-CN": "在运行 iOS 26 及以上系统的设备上，通过实时活动（Live Activities）在灵动岛展示 iCloud 同步进度。"
+      },
+      "details": {
+        "en": "Targeting iOS 26 and later. The target release version and date have not yet been determined.",
+        "zh-CN": "面向 iOS 26 及以上系统开发，目标版本与上线时间待定。"
+      },
+      "updatedAt": "2026-12-04",
+      "releaseVersion": null,
+      "releaseStatus": "in_development",
+      "releaseLabel": {
+        "en": "In Development",
+        "zh-CN": "开发中"
+      },
+      "sortOrder": 1
+    },
+    {
+      "id": "BUG-006",
+      "type": "bug",
+      "status": "fixed",
+      "title": {
+        "en": "Prevent crashes when permanently deleting multiple large files",
+        "zh-CN": "修复彻底删除多个大文件时异常崩溃"
+      },
+      "summary": {
+        "en": "Fixed a crash that could occur when permanently deleting multiple large files in one operation.",
+        "zh-CN": "已修复一次性彻底删除多个大文件时可能触发的异常崩溃问题。"
+      },
+      "details": {
+        "en": "The issue has been fixed.",
+        "zh-CN": "问题已修复。"
+      },
+      "updatedAt": "2026-12-04",
+      "releaseVersion": null,
+      "releaseStatus": "fixed",
+      "releaseLabel": {
+        "en": "Fixed",
+        "zh-CN": "已修复"
       },
       "sortOrder": 0
     },
