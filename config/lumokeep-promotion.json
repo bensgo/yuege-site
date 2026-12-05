@@ -11,26 +11,40 @@
     "free": {
       "home": true,
       "cleanup_success": true,
+      "time_machine_success": true,
+      "photo_compression_success": true,
+      "video_compression_success": true,
       "settings": true
     },
     "pro": {
       "home": false,
       "cleanup_success": false,
+      "time_machine_success": false,
+      "photo_compression_success": false,
+      "video_compression_success": false,
       "settings": true
     },
     "free_lifetime_pro": {
       "home": true,
       "cleanup_success": true,
+      "time_machine_success": true,
+      "photo_compression_success": true,
+      "video_compression_success": true,
       "settings": true
     },
     "unknown_pro": {
       "home": false,
       "cleanup_success": false,
+      "time_machine_success": false,
+      "photo_compression_success": false,
+      "video_compression_success": false,
       "settings": true
     }
   },
   "frequency": {
     "cleanupDailyLimit": 1,
+    "completionDailyLimit": 2,
+    "completionPerPlacementDailyLimit": 1,
     "dismissCooldownDays": 7
   },
   "cache": {
@@ -39,6 +53,9 @@
   "campaignTokens": {
     "home": "lumokeep_home",
     "cleanup_success": "lumokeep_cleanup",
+    "time_machine_success": "lumokeep_time_machine",
+    "photo_compression_success": "lumokeep_photo_compression",
+    "video_compression_success": "lumokeep_video_compression",
     "settings": "lumokeep_settings",
     "pro_settings": "lumokeep_pro_settings"
   },
