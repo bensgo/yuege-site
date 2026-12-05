@@ -44,7 +44,7 @@
   },
   "proOffer": {
     "enabled": true,
-    "campaignId": "lumokeep_public_three_v1",
+    "campaignId": "lumokeep_public_three_v2",
     "offerCode": "HIDEPHOTOSTHREE",
     "startsAt": null,
     "expiresAt": null,
@@ -55,8 +55,15 @@
         "offer": 2.99
       }
     },
+    "priceFallback": {
+      "currencyCode": "USD",
+      "original": 12.99,
+      "offer": 2.99
+    },
     "fallbackToAppStore": true,
     "eligibleMembershipTypes": [
+      "free",
+      "free_lifetime_pro",
       "paid_pro"
     ],
     "displayDurationSeconds": 86400
