@@ -42,10 +42,10 @@
     }
   },
   "frequency": {
-    "cleanupDailyLimit": 1,
-    "completionDailyLimit": 2,
-    "completionPerPlacementDailyLimit": 1,
-    "dismissCooldownDays": 7
+    "cleanupDailyLimit": 3,
+    "completionDailyLimit": 5,
+    "completionPerPlacementDailyLimit": 2,
+    "dismissCooldownDays": 1
   },
   "cache": {
     "maxAgeSeconds": 86400
