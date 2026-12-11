@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "enabled": false,
+  "environment": "production",
+  "campaignId": "replace-with-campaign-id",
+  "productId": "privatemoments.pro.lifetime",
+  "appStoreId": "6812803369",
+  "startsAt": "2026-12-15T00:00:00Z",
+  "expiresAt": "2026-12-31T08:00:00Z",
+  "cacheTTLSeconds": 3600,
+  "maxPriceAgeSeconds": 86400,
+  "placements": {
+    "home": true,
+    "paywall": true,
+    "settings": true
+  },
+  "offers": [
+    {
+      "id": "welcome-v1",
+      "enabled": false,
+      "type": "welcome",
+      "priority": 100,
+      "eligibility": {
+        "minInstallDays": 0,
+        "maxInstallDaysExclusive": 8,
+        "minSuccessfulImports": 1,
+        "minActiveDaysLast7": 0,
+        "neverPurchased": true,
+        "oncePerUser": true,
+        "oncePerCampaign": true,
+        "cooldownDays": 0
+      },
+      "displayDurationHours": 24,
+      "appleOfferId": null,
+      "appleOfferReferenceName": null,
+      "offerCode": null,
+      "appleCodeBatchIds": [],
+      "codeExpiresAt": null,
+      "priceVerifiedAt": null,
+      "prices": {}
+    },
+    {
+      "id": "long_term_free-v1",
+      "enabled": false,
+      "type": "long_term_free",
+      "priority": 200,
+      "eligibility": {
+        "minInstallDays": 30,
+        "maxInstallDaysExclusive": null,
+        "minSuccessfulImports": 0,
+        "minActiveDaysLast7": 2,
+        "neverPurchased": true,
+        "oncePerUser": false,
+        "oncePerCampaign": true,
+        "cooldownDays": 60
+      },
+      "displayDurationHours": 48,
+      "appleOfferId": null,
+      "appleOfferReferenceName": null,
+      "offerCode": null,
+      "appleCodeBatchIds": [],
+      "codeExpiresAt": null,
+      "priceVerifiedAt": null,
+      "prices": {}
+    }
+  ]
+}
