@@ -62,20 +62,20 @@
   "proOffer": {
     "enabled": true,
     "campaignId": "lumokeep_public_three_v2",
-    "offerCode": "HIDEPHOTOSTHREE",
+    "offerCode": "HIDEPHOTOS599",
     "startsAt": null,
     "expiresAt": null,
     "showCountdown": true,
     "prices": {
       "USD": {
-        "original": 12.99,
-        "offer": 2.99
+        "original": 14.99,
+        "offer": 5.99
       }
     },
     "priceFallback": {
       "currencyCode": "USD",
-      "original": 12.99,
-      "offer": 2.99
+      "original": 14.99,
+      "offer": 5.99
     },
     "fallbackToAppStore": true,
     "eligibleMembershipTypes": [
