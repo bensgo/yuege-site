@@ -1,0 +1,27 @@
+name: 核对终身优惠价格
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13 */6 * * *'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'PyJWT[crypto]==2.10.1' 'jsonschema[format]==4.25.1'
+      - run: python -m unittest discover -s scripts -p test_sync_iap_offers.py
+      - run: python scripts/sync_iap_offers.py --output "${{ runner.temp }}/offer-review"
+        env:
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lifetime-offer-review
+          path: ${{ runner.temp }}/offer-review
+          retention-days: 1

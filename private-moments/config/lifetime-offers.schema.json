@@ -1,0 +1,337 @@
+{
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "enabled": {
+      "type": "boolean"
+    },
+    "environment": {
+      "enum": [
+        "production",
+        "debug"
+      ]
+    },
+    "campaignId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "productId": {
+      "const": "privatemoments.pro.lifetime"
+    },
+    "appStoreId": {
+      "const": "6812803369"
+    },
+    "startsAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "expiresAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "cacheTTLSeconds": {
+      "type": "integer",
+      "minimum": 60,
+      "maximum": 3600
+    },
+    "maxPriceAgeSeconds": {
+      "type": "integer",
+      "minimum": 60,
+      "maximum": 86400
+    },
+    "placements": {
+      "type": "object",
+      "properties": {
+        "home": {
+          "type": "boolean"
+        },
+        "paywall": {
+          "type": "boolean"
+        },
+        "settings": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "home",
+        "paywall",
+        "settings"
+      ],
+      "additionalProperties": false
+    },
+    "offers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "type": {
+            "enum": [
+              "welcome",
+              "long_term_free"
+            ]
+          },
+          "priority": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000
+          },
+          "eligibility": {
+            "type": "object",
+            "properties": {
+              "minInstallDays": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 3650
+              },
+              "maxInstallDaysExclusive": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 3651
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "minSuccessfulImports": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 10000
+              },
+              "minActiveDaysLast7": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 7
+              },
+              "neverPurchased": {
+                "const": true
+              },
+              "oncePerUser": {
+                "type": "boolean"
+              },
+              "oncePerCampaign": {
+                "const": true
+              },
+              "cooldownDays": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 3650
+              }
+            },
+            "required": [
+              "minInstallDays",
+              "maxInstallDaysExclusive",
+              "minSuccessfulImports",
+              "minActiveDaysLast7",
+              "neverPurchased",
+              "oncePerUser",
+              "oncePerCampaign",
+              "cooldownDays"
+            ],
+            "additionalProperties": false
+          },
+          "displayDurationHours": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 168
+          },
+          "appleOfferId": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "appleOfferReferenceName": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "offerCode": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9]{1,64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "appleCodeBatchIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            "uniqueItems": true,
+            "maxItems": 1
+          },
+          "codeExpiresAt": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "priceVerifiedAt": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "Z$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "prices": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[A-Z]{3}$"
+            },
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "currency": {
+                  "type": "string",
+                  "pattern": "^[A-Z]{3}$"
+                },
+                "price": {
+                  "type": "string",
+                  "pattern": "^(0|[1-9][0-9]{0,8})(\\.[0-9]{1,4})?$"
+                }
+              },
+              "required": [
+                "currency",
+                "price"
+              ],
+              "additionalProperties": false
+            },
+            "maxProperties": 175
+          }
+        },
+        "required": [
+          "id",
+          "enabled",
+          "type",
+          "priority",
+          "eligibility",
+          "displayDurationHours",
+          "appleOfferId",
+          "appleOfferReferenceName",
+          "offerCode",
+          "appleCodeBatchIds",
+          "codeExpiresAt",
+          "priceVerifiedAt",
+          "prices"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "enabled": {
+                  "const": true
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "appleOfferId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                "appleOfferReferenceName": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128
+                },
+                "offerCode": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9]{1,64}$"
+                },
+                "appleCodeBatchIds": {
+                  "minItems": 1
+                },
+                "codeExpiresAt": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "Z$"
+                },
+                "priceVerifiedAt": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "Z$"
+                },
+                "prices": {
+                  "minProperties": 1
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 2
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "revision",
+    "enabled",
+    "environment",
+    "campaignId",
+    "productId",
+    "appStoreId",
+    "startsAt",
+    "expiresAt",
+    "cacheTTLSeconds",
+    "maxPriceAgeSeconds",
+    "placements",
+    "offers"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hide Photos Lifetime Offer Configuration v1"
+}
