@@ -1,6 +1,220 @@
 (() => {
 "use strict";
 const translations={
+  "id": [
+    [
+      "Situs produk ↗",
+      "HIDE PHOTOS · PENAWARAN KHUSUS",
+      "Privasi seumur hidup.",
+      "Hanya US$5,99.",
+      "Lindungi foto dan video pribadi Anda. Bayar sekali untuk Lifetime Pro, tanpa langganan berulang.",
+      "Pro seumur hidup",
+      "DISKON 60%",
+      "Hemat US$9,00",
+      "Pembelian sekali",
+      "Tukarkan penawaran di App Store",
+      "Kode penawaran",
+      "Salin kode",
+      "Harga acuan AS dalam USD. Kelayakan, ketersediaan, dan harga lokal dikonfirmasi oleh Apple.",
+      "Unduh gratis di App Store ↗",
+      "Sudah menginstal? Tukarkan penawaran di atas.",
+      "✓ Enkripsi di perangkat",
+      "✓ Tanpa akun tambahan",
+      "✓ Tanpa iklan",
+      "Layar utama brankas Hide Photos yang sebenarnya",
+      "Tampilan asli aplikasi iPhone"
+    ],
+    [
+      "KONTROL LEBIH BESAR ATAS PRIVASI ANDA",
+      "Sesuaikan brankas pribadi Anda.",
+      "Sinkronisasi iCloud terenkripsi",
+      "Sinkronisasi Pro opsional pada perangkat Apple yang didukung, dengan enkripsi sebelum pengunggahan.",
+      "Transfer Wi-Fi",
+      "Transfer Pro antara iPhone dan komputer di jaringan lokal tepercaya. HTTP lokal tidak dienkripsi selama transfer.",
+      "Album pribadi",
+      "Atur foto dan video dengan kunci terpisah untuk setiap album.",
+      "PIN dan Face ID",
+      "Lindungi brankas dengan kredensial Anda sendiri.",
+      "Brankas umpan",
+      "Ruang terpisah dengan PIN berbeda; ketersediaan bergantung pada paket.",
+      "Cadangan terenkripsi",
+      "Buat cadangan terenkripsi yang dapat dipindahkan dan simpan kredensial pemulihan Anda.",
+      "Fitur dan batasan bergantung pada paket dan versi aplikasi. Lihat layar peningkatan di aplikasi untuk detail terkini."
+    ],
+    [
+      "KEPERCAYAAN DAN TRANSPARANSI",
+      "Privasi Anda adalah prioritas.",
+      "Isi brankas dienkripsi secara lokal dengan AES-GCM. Sinkronisasi iCloud terenkripsi opsional berada dalam kendali Anda. Pelajari cara data Anda dilindungi.",
+      "Detail keamanan",
+      "Tangkapan layar asli dan ulasan",
+      "Pertanyaan umum",
+      "Apakah Hide Photos gratis diunduh?",
+      "Ya. Anda dapat memulai gratis dan memilih pembelian Pro di aplikasi.",
+      "Apakah Pro seumur hidup diperpanjang otomatis?",
+      "Tidak. Paket seumur hidup adalah pembelian sekali, terpisah dari pilihan langganan berulang.",
+      "Bagaimana cara mendapatkan diskon?",
+      "Ketuk tombol atau salin HIDEPHOTOS599 dan tukarkan melalui Apple. Jika penawaran tidak tersedia, Anda dapat ",
+      "meminta diskon Pro 50% kepada pengembang",
+      ", sesuai ketersediaan. Situs ini tidak menerima pembayaran.",
+      "Bisakah saya memulihkan pembelian?",
+      "Gunakan Pulihkan Pembelian di aplikasi dengan Akun Apple yang digunakan saat pembelian awal. Memulihkan Pro tidak memulihkan isi brankas yang telah dihapus.",
+      "Mengapa harga saya bisa berbeda?",
+      "Harga dan kelayakan penawaran berbeda menurut negara dan akun. Konfirmasikan harga sebenarnya di layar pembelian Apple.",
+      "Tukarkan Pro seumur hidup seharga US$5,99 ↗",
+      "Unduh gratis di App Store",
+      "Privasi",
+      "Dukungan",
+      "Beranda",
+      "Disalin!",
+      "Kode disalin. Tukarkan di App Store.",
+      "Pilih dan salin HIDEPHOTOS599 secara manual.",
+      "Hide Photos Pro — Penawaran seumur hidup",
+      "Jelajahi Hide Photos Lifetime Pro, penawaran resmi App Store, dan fitur brankas foto pribadi."
+    ]
+  ],
+  "th": [
+    [
+      "เว็บไซต์ผลิตภัณฑ์ ↗",
+      "HIDE PHOTOS · ข้อเสนอพิเศษ",
+      "ความเป็นส่วนตัวตลอดชีพ",
+      "เพียง US$5.99",
+      "ปกป้องรูปภาพและวิดีโอส่วนตัวของคุณ ซื้อ Lifetime Pro เพียงครั้งเดียวโดยไม่ต้องสมัครสมาชิกแบบต่ออายุ",
+      "Pro ตลอดชีพ",
+      "ลด 60%",
+      "ประหยัด US$9.00",
+      "ซื้อครั้งเดียว",
+      "แลกรับข้อเสนอใน App Store",
+      "รหัสข้อเสนอ",
+      "คัดลอกรหัส",
+      "ราคาอ้างอิงของสหรัฐฯ เป็นสกุล USD โดย Apple จะยืนยันสิทธิ์ ความพร้อมใช้งาน และราคาท้องถิ่น",
+      "ดาวน์โหลดฟรีใน App Store ↗",
+      "ติดตั้งแล้วใช่ไหม แลกรับข้อเสนอด้านบนได้เลย",
+      "✓ เข้ารหัสบนอุปกรณ์",
+      "✓ ไม่ต้องมีบัญชีเพิ่มเติม",
+      "✓ ไม่มีโฆษณา",
+      "หน้าหลักจริงของคลังส่วนตัว Hide Photos",
+      "หน้าตาแอปจริงบน iPhone"
+    ],
+    [
+      "ควบคุมความเป็นส่วนตัวได้มากขึ้น",
+      "ปรับแต่งคลังส่วนตัวในแบบของคุณ",
+      "ซิงค์ iCloud แบบเข้ารหัส",
+      "การซิงค์ Pro ที่เลือกใช้ได้บนอุปกรณ์ Apple ที่รองรับ โดยเข้ารหัสก่อนอัปโหลด",
+      "ถ่ายโอนผ่าน Wi-Fi",
+      "ฟังก์ชัน Pro สำหรับถ่ายโอนระหว่าง iPhone กับคอมพิวเตอร์บนเครือข่ายท้องถิ่นที่เชื่อถือได้ การรับส่งผ่าน HTTP ในเครือข่ายท้องถิ่นไม่ได้เข้ารหัส",
+      "อัลบั้มส่วนตัว",
+      "จัดระเบียบรูปภาพและวิดีโอด้วยการล็อกแยกแต่ละอัลบั้ม",
+      "PIN และ Face ID",
+      "ปกป้องคลังด้วยข้อมูลยืนยันตัวตนของคุณ",
+      "คลังลวง",
+      "พื้นที่แยกที่ใช้ PIN ต่างกัน การใช้งานขึ้นอยู่กับแพ็กเกจ",
+      "ข้อมูลสำรองแบบเข้ารหัส",
+      "สร้างข้อมูลสำรองแบบเข้ารหัสที่ย้ายได้และเก็บข้อมูลสำหรับการกู้คืนไว้",
+      "ฟีเจอร์และข้อจำกัดขึ้นอยู่กับแพ็กเกจและเวอร์ชันแอป ดูรายละเอียดล่าสุดในหน้าอัปเกรดภายในแอป"
+    ],
+    [
+      "ความน่าเชื่อถือและความโปร่งใส",
+      "ความเป็นส่วนตัวของคุณมาก่อน",
+      "เนื้อหาในคลังถูกเข้ารหัสภายในอุปกรณ์ด้วย AES-GCM คุณควบคุมการซิงค์ iCloud แบบเข้ารหัสที่เลือกใช้ได้ เรียนรู้วิธีปกป้องข้อมูลของคุณ",
+      "รายละเอียดความปลอดภัย",
+      "ภาพหน้าจอจริงและรีวิว",
+      "คำถามที่พบบ่อย",
+      "ดาวน์โหลด Hide Photos ฟรีได้หรือไม่",
+      "ได้ คุณสามารถเริ่มใช้ฟรีและเลือกซื้อ Pro ภายในแอปได้",
+      "Pro ตลอดชีพต่ออายุอัตโนมัติหรือไม่",
+      "ไม่ แพ็กเกจตลอดชีพซื้อเพียงครั้งเดียว แยกจากตัวเลือกการสมัครสมาชิกแบบต่ออายุ",
+      "จะรับส่วนลดได้อย่างไร",
+      "แตะปุ่มหรือคัดลอก HIDEPHOTOS599 แล้วแลกรับผ่าน Apple หากข้อเสนอไม่พร้อมใช้งาน คุณสามารถ",
+      "ขอส่วนลด Pro 50% จากนักพัฒนา",
+      " ทั้งนี้ขึ้นอยู่กับความพร้อมใช้งาน เว็บไซต์นี้ไม่รับชำระเงิน",
+      "กู้คืนการซื้อได้หรือไม่",
+      "ใช้ฟังก์ชันกู้คืนการซื้อในแอปด้วยบัญชี Apple ที่ใช้ซื้อครั้งแรก การกู้คืน Pro ไม่ได้กู้คืนเนื้อหาในคลังที่ถูกลบ",
+      "ทำไมราคาของฉันอาจแตกต่างกัน",
+      "ราคาและสิทธิ์รับข้อเสนอแตกต่างกันตามประเทศและบัญชี โปรดยืนยันราคาจริงบนหน้าซื้อของ Apple",
+      "แลกรับ Pro ตลอดชีพในราคา US$5.99 ↗",
+      "ดาวน์โหลดฟรีใน App Store",
+      "ความเป็นส่วนตัว",
+      "บริการช่วยเหลือ",
+      "หน้าหลัก",
+      "คัดลอกแล้ว!",
+      "คัดลอกรหัสแล้ว แลกรับใน App Store",
+      "โปรดเลือกและคัดลอก HIDEPHOTOS599 ด้วยตนเอง",
+      "Hide Photos Pro — ข้อเสนอตลอดชีพ",
+      "สำรวจ Hide Photos Lifetime Pro ข้อเสนออย่างเป็นทางการของ App Store และฟีเจอร์คลังรูปภาพส่วนตัว"
+    ]
+  ],
+  "vi": [
+    [
+      "Trang sản phẩm ↗",
+      "HIDE PHOTOS · ƯU ĐÃI ĐẶC BIỆT",
+      "Riêng tư trọn đời.",
+      "Chỉ 5,99 USD.",
+      "Bảo vệ ảnh và video riêng tư. Chỉ thanh toán một lần cho Lifetime Pro, không cần đăng ký định kỳ.",
+      "Pro trọn đời",
+      "GIẢM 60%",
+      "Tiết kiệm 9,00 USD",
+      "Mua một lần",
+      "Đổi ưu đãi trên App Store",
+      "Mã ưu đãi",
+      "Sao chép mã",
+      "Giá tham chiếu tại Mỹ bằng USD. Apple xác nhận điều kiện, tính khả dụng và giá địa phương.",
+      "Tải miễn phí trên App Store ↗",
+      "Đã cài đặt? Hãy đổi ưu đãi ở trên.",
+      "✓ Mã hóa trên thiết bị",
+      "✓ Không cần tài khoản bổ sung",
+      "✓ Không quảng cáo",
+      "Màn hình chính thực tế của kho bảo mật Hide Photos",
+      "Giao diện ứng dụng thực tế trên iPhone"
+    ],
+    [
+      "KIỂM SOÁT QUYỀN RIÊNG TƯ TỐT HƠN",
+      "Tùy chỉnh kho bảo mật riêng của bạn.",
+      "Đồng bộ iCloud có mã hóa",
+      "Tính năng đồng bộ Pro tùy chọn trên các thiết bị Apple được hỗ trợ, mã hóa trước khi tải lên.",
+      "Truyền qua Wi-Fi",
+      "Tính năng Pro để truyền giữa iPhone và máy tính trên mạng cục bộ đáng tin cậy. HTTP cục bộ không được mã hóa trong quá trình truyền.",
+      "Album riêng tư",
+      "Sắp xếp ảnh và video với khóa riêng cho từng album.",
+      "PIN và Face ID",
+      "Bảo vệ kho bằng thông tin xác thực của bạn.",
+      "Kho ngụy trang",
+      "Các không gian riêng với mã PIN khác nhau; tính khả dụng tùy theo gói.",
+      "Bản sao lưu mã hóa",
+      "Tạo bản sao lưu mã hóa có thể chuyển đi và giữ thông tin khôi phục của bạn.",
+      "Tính năng và giới hạn tùy theo gói và phiên bản ứng dụng. Xem màn hình nâng cấp trong ứng dụng để biết chi tiết."
+    ],
+    [
+      "TIN CẬY VÀ MINH BẠCH",
+      "Quyền riêng tư của bạn là ưu tiên hàng đầu.",
+      "Nội dung trong kho được mã hóa cục bộ bằng AES-GCM. Bạn kiểm soát tính năng đồng bộ iCloud mã hóa tùy chọn. Tìm hiểu cách dữ liệu của bạn được bảo vệ.",
+      "Chi tiết bảo mật",
+      "Ảnh chụp màn hình thực tế và đánh giá",
+      "Câu hỏi thường gặp",
+      "Hide Photos có miễn phí tải xuống không?",
+      "Có. Bạn có thể bắt đầu miễn phí và tùy chọn mua Pro trong ứng dụng.",
+      "Pro trọn đời có tự động gia hạn không?",
+      "Không. Gói trọn đời là giao dịch mua một lần, tách biệt với các gói đăng ký định kỳ.",
+      "Làm sao để được giảm giá?",
+      "Chạm nút hoặc sao chép HIDEPHOTOS599 và đổi mã qua Apple. Nếu ưu đãi không khả dụng, bạn có thể ",
+      "yêu cầu nhà phát triển giảm 50% giá Pro",
+      ", tùy theo tình trạng khả dụng. Trang web này không thu tiền.",
+      "Tôi có thể khôi phục giao dịch mua không?",
+      "Dùng Khôi phục giao dịch mua trong ứng dụng với Tài khoản Apple đã dùng khi mua lần đầu. Khôi phục Pro không khôi phục nội dung kho đã xóa.",
+      "Tại sao giá của tôi có thể khác?",
+      "Giá và điều kiện ưu đãi thay đổi theo quốc gia và tài khoản. Xác nhận giá thực tế trên màn hình mua của Apple.",
+      "Đổi Pro trọn đời với giá 5,99 USD ↗",
+      "Tải miễn phí trên App Store",
+      "Quyền riêng tư",
+      "Hỗ trợ",
+      "Trang chủ",
+      "Đã sao chép!",
+      "Đã sao chép mã. Hãy đổi mã trên App Store.",
+      "Chọn và sao chép HIDEPHOTOS599 theo cách thủ công.",
+      "Hide Photos Pro — Ưu đãi trọn đời",
+      "Khám phá Hide Photos Lifetime Pro, các ưu đãi chính thức trên App Store và tính năng kho ảnh riêng tư."
+    ]
+  ],
+
   "sv": [
     [
       "Produktwebbplats ↗",
@@ -1424,9 +1638,9 @@ const translations={
     ]
   ]
 };
-const languages={en:"English",fr:"Français",de:"Deutsch",es:"Español",it:"Italiano",pt:"Português",nl:"Nederlands",pl:"Polski","zh-Hans":"简体中文","zh-Hant":"繁體中文",ja:"日本語",ko:"한국어","pt-BR":"Português (Brasil)",tr:"Türkçe",sv:"Svenska",da:"Dansk",nb:"Norsk bokmål",fi:"Suomi",cs:"Čeština",uk:"Українська",ar:"العربية"};
+const languages={en:"English",fr:"Français",de:"Deutsch",es:"Español",it:"Italiano",pt:"Português",nl:"Nederlands",pl:"Polski","zh-Hans":"简体中文","zh-Hant":"繁體中文",ja:"日本語",ko:"한국어","pt-BR":"Português (Brasil)",tr:"Türkçe",sv:"Svenska",da:"Dansk",nb:"Norsk bokmål",fi:"Suomi",cs:"Čeština",uk:"Українська",ar:"العربية",id:"Bahasa Indonesia",th:"ไทย",vi:"Tiếng Việt"};
 const params=new URLSearchParams(location.search);
-const resolve=tag=>{const normalized=String(tag||"").trim().replace(/_/g,"-").toLowerCase();const parts=normalized.split("-");const key=parts[0];if(key==="zh"){if(parts.includes("hant"))return "zh-Hant";if(parts.includes("hans"))return "zh-Hans";return parts.some(p=>["tw","hk","mo"].includes(p))?"zh-Hant":"zh-Hans";}if(key==="pt"&&parts.includes("br"))return "pt-BR";if(["no","nn"].includes(key))return "nb";return Object.prototype.hasOwnProperty.call(languages,key)?key:null;};
+const resolve=tag=>{const normalized=String(tag||"").trim().replace(/_/g,"-").toLowerCase();const parts=normalized.split("-");const key=parts[0];if(key==="zh"){if(parts.includes("hant"))return "zh-Hant";if(parts.includes("hans"))return "zh-Hans";return parts.some(p=>["tw","hk","mo"].includes(p))?"zh-Hant":"zh-Hans";}if(key==="pt"&&parts.includes("br"))return "pt-BR";if(["no","nn"].includes(key))return "nb";if(key==="in")return "id";return Object.prototype.hasOwnProperty.call(languages,key)?key:null;};
 const lang=params.has("lang")?(resolve(params.get("lang"))||"en"):((navigator.languages||[navigator.language]).map(resolve).find(Boolean)||"en");
 const set=(selector,value)=>{const el=document.querySelector(selector);if(el)el.textContent=value;};
 const first=(el,value)=>{if(el?.firstChild?.nodeType===3)el.firstChild.nodeValue=value;};
@@ -1434,7 +1648,7 @@ document.documentElement.lang=lang;
 document.documentElement.dir=lang==="ar"?"rtl":"ltr";
 if(lang==="ar"){document.querySelectorAll(".offer-price strong,.offer-original del,.offer-code code").forEach(el=>{el.dir="ltr";el.style.unicodeBidi="isolate";});}
 const picker=document.createElement("select");
-picker.id="offer-language";picker.setAttribute("aria-label",({en:"Language",fr:"Langue",de:"Sprache",es:"Idioma",it:"Lingua",pt:"Idioma",nl:"Taal",pl:"Język","zh-Hans":"语言","zh-Hant":"語言",ja:"言語",ko:"언어","pt-BR":"Idioma",tr:"Dil",sv:"Språk",da:"Sprog",nb:"Språk",fi:"Kieli",cs:"Jazyk",uk:"Мова",ar:"اللغة"})[lang]);
+picker.id="offer-language";picker.setAttribute("aria-label",({en:"Language",fr:"Langue",de:"Sprache",es:"Idioma",it:"Lingua",pt:"Idioma",nl:"Taal",pl:"Język","zh-Hans":"语言","zh-Hant":"語言",ja:"言語",ko:"언어","pt-BR":"Idioma",tr:"Dil",sv:"Språk",da:"Sprog",nb:"Språk",fi:"Kieli",cs:"Jazyk",uk:"Мова",ar:"اللغة",id:"Bahasa",th:"ภาษา",vi:"Ngôn ngữ"})[lang]);
 for(const [value,label] of Object.entries(languages)){const option=document.createElement("option");option.value=value;option.textContent=label;option.selected=value===lang;picker.append(option);}
 picker.addEventListener("change",()=>{const url=new URL(location.href);url.searchParams.set("lang",picker.value);location.assign(url.href);});
 document.querySelector(".offer-nav").append(picker);
