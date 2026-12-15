@@ -11,27 +11,41 @@
     "free": {
       "home": true,
       "cleanup_success": true,
+      "time_machine_success": true,
+      "photo_compression_success": true,
+      "video_compression_success": true,
       "settings": true
     },
     "pro": {
       "home": false,
       "cleanup_success": false,
+      "time_machine_success": false,
+      "photo_compression_success": false,
+      "video_compression_success": false,
       "settings": true
     },
     "free_lifetime_pro": {
       "home": true,
       "cleanup_success": true,
+      "time_machine_success": true,
+      "photo_compression_success": true,
+      "video_compression_success": true,
       "settings": true
     },
     "unknown_pro": {
       "home": false,
       "cleanup_success": false,
+      "time_machine_success": false,
+      "photo_compression_success": false,
+      "video_compression_success": false,
       "settings": true
     }
   },
   "frequency": {
-    "cleanupDailyLimit": 1,
-    "dismissCooldownDays": 7
+    "cleanupDailyLimit": 3,
+    "completionDailyLimit": 5,
+    "completionPerPlacementDailyLimit": 2,
+    "dismissCooldownDays": 1
   },
   "cache": {
     "maxAgeSeconds": 86400
@@ -39,21 +53,37 @@
   "campaignTokens": {
     "home": "lumokeep_home",
     "cleanup_success": "lumokeep_cleanup",
+    "time_machine_success": "lumokeep_time_machine",
+    "photo_compression_success": "lumokeep_photo_compression",
+    "video_compression_success": "lumokeep_video_compression",
     "settings": "lumokeep_settings",
     "pro_settings": "lumokeep_pro_settings"
   },
   "proOffer": {
-    "enabled": false,
-    "campaignId": "lumokeep_pro_001",
-    "offerCode": null,
+    "enabled": true,
+    "campaignId": "lumokeep_public_three_v2",
+    "offerCode": "HIDEPHOTOS599",
     "startsAt": null,
     "expiresAt": null,
     "showCountdown": true,
-    "prices": {},
+    "prices": {
+      "USD": {
+        "original": 14.99,
+        "offer": 5.99
+      }
+    },
+    "priceFallback": {
+      "currencyCode": "USD",
+      "original": 14.99,
+      "offer": 5.99
+    },
     "fallbackToAppStore": true,
     "eligibleMembershipTypes": [
+      "free",
+      "free_lifetime_pro",
       "paid_pro"
-    ]
+    ],
+    "displayDurationSeconds": 86400
   },
   "membershipPolicy": {
     "freeLifetimeUsesFreePlacements": true,
