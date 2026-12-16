@@ -9,7 +9,7 @@ from pathlib import Path
 import re
 import time as delay
 from urllib.error import HTTPError
-from urllib.parse import quote, urlsplit
+from urllib.parse import parse_qsl, quote, urlsplit
 from urllib.request import Request, HTTPRedirectHandler, build_opener
 from zoneinfo import ZoneInfo
 
@@ -113,7 +113,69 @@ def prices(apple, offer_id, product_id):
     return dict(sorted(result.items()))
 
 
+def lifetime_offers(draft, apple):
+    products = [x for x in apple.rows(f"/v1/apps/{draft['appStoreId']}/inAppPurchasesV2?limit=200")
+                if x["attributes"]["productId"] == draft["productId"]]
+    require(len(products) == 1, "Expected a unique lifetime product")
+    product = products[0]
+    require(product["attributes"]["inAppPurchaseType"] == "NON_CONSUMABLE"
+            and product["attributes"]["state"] == "APPROVED", "Lifetime product is not approved")
+    product_id = resource_id(product)
+    offers = {x["id"]: x for x in apple.rows(f"/v2/inAppPurchases/{product_id}/offerCodes?limit=200")}
+    return product_id, offers
+
+
+def synchronize_subscriber_offer(draft, apple, now):
+    target = draft["subscriberLifetimeUpgrade"]
+    start, end = utc(target["startsAt"]), utc(target["endsAt"])
+    require(start < end and now < end, "Invalid subscriber campaign time window")
+    require(target["campaignId"].strip() and target["campaignId"] != draft["campaignId"],
+            "Subscriber campaign needs a distinct ID")
+    require(all(target["appleOfferId"] != item.get("appleOfferId") and
+                target["appleOfferReferenceName"] != item.get("appleOfferReferenceName")
+                for item in draft["offers"]), "Subscriber campaign must use a separate ASC offer")
+    product_id, offers = lifetime_offers(draft, apple)
+    offer = offers.get(target["appleOfferId"])
+    require(offer, "Configured subscriber ASC offer is absent")
+    attributes = offer["attributes"]
+    eligible_history = set(attributes["customerEligibilities"])
+    require(attributes["active"] is True and attributes["name"] == target["appleOfferReferenceName"]
+            and eligible_history and eligible_history <= {"ACTIVE_SPENDER", "CHURNED_SPENDER"},
+            "Inactive subscriber offer or ineligible purchase history")
+    offer_id = resource_id(offer)
+    actual = prices(apple, offer_id, product_id)
+    batches = apple.rows(f"/v1/inAppPurchaseOfferCodes/{offer_id}/customCodes?limit=200")
+    free_codes = {item["offerCode"].upper() for item in draft["offers"] if item.get("offerCode")}
+    for storefront, entry in target["storefronts"].items():
+        code = entry.get("code", target.get("code"))
+        require(code and code.upper() not in free_codes, "Missing or duplicated subscriber code")
+        url = urlsplit(entry.get("redeemURL", target.get("redeemURL", "")))
+        require(url.scheme == "https" and url.netloc == "apps.apple.com" and url.path == "/redeem"
+                and not url.fragment and sorted(parse_qsl(url.query, keep_blank_values=True)) ==
+                [("code", code), ("ctx", "offercodes"), ("id", draft["appStoreId"])], "Invalid Apple redemption URL")
+        matching = [row for row in batches if row["attributes"]["customCode"] == code
+                    and row["attributes"]["active"] is True
+                    and row["attributes"].get("expirationDate")
+                    and deadline(row["attributes"]["expirationDate"]) >= end]
+        require(len(matching) == 1, "Expected one active code batch covering the subscriber campaign")
+        require(Decimal(entry["offerPrice"]) > 0 and storefront in actual,
+                "Missing positive subscriber price or ASC territory")
+        entry["currency"] = actual[storefront]["currency"]
+        entry["offerPrice"] = actual[storefront]["price"]
+    return {"territoryCount": len(target["storefronts"])}
+
+
 def synchronize(config, apple, now):
+    draft, report = synchronize_free_offers(config, apple, now)
+    if draft.get("subscriberLifetimeUpgrade", {}).get("enabled"):
+        report["subscriberLifetimeUpgrade"] = synchronize_subscriber_offer(draft, apple, now)
+        report["status"] = "review_required"
+        report["checkedAt"] = iso(now)
+        draft["revision"] = config["revision"] + 1
+    return draft, report
+
+
+def synchronize_free_offers(config, apple, now):
     draft = copy.deepcopy(config)
     eligible = [x for x in draft["offers"] if x["enabled"]]
     if not eligible:
@@ -128,14 +190,7 @@ def synchronize(config, apple, now):
                 and len(x["appleCodeBatchIds"]) == 1 for x in eligible), "Missing ASC offer binding")
     require(len({x["appleOfferId"] for x in eligible}) == len(eligible)
             and len({x["appleOfferReferenceName"] for x in eligible}) == len(eligible), "Duplicate ASC offer binding")
-    products = [x for x in apple.rows(f"/v1/apps/{draft['appStoreId']}/inAppPurchasesV2?limit=200")
-                if x["attributes"]["productId"] == draft["productId"]]
-    require(len(products) == 1, "Expected a unique lifetime product")
-    product = products[0]
-    require(product["attributes"]["inAppPurchaseType"] == "NON_CONSUMABLE"
-            and product["attributes"]["state"] == "APPROVED", "Lifetime product is not approved")
-    product_id = resource_id(product)
-    offers = {x["id"]: x for x in apple.rows(f"/v2/inAppPurchases/{product_id}/offerCodes?limit=200")}
+    product_id, offers = lifetime_offers(draft, apple)
     require(len({x["offerCode"].upper() for x in eligible}) == len(eligible), "Shared codes must be unique")
     report = []
     for target in eligible:
@@ -187,7 +242,7 @@ def main():
         require(validator.is_valid(validation) and config["environment"] == "production", "Invalid configuration schema")
         now = datetime.now(timezone.utc)
         apple = None
-        if any(x["enabled"] for x in config["offers"]):
+        if any(x["enabled"] for x in config["offers"]) or config.get("subscriberLifetimeUpgrade", {}).get("enabled"):
             import jwt
             token = jwt.encode({
                 "iss": os.environ["ASC_ISSUER_ID"], "aud": "appstoreconnect-v1",

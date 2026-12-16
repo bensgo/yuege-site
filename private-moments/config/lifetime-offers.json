@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "enabled": false,
   "environment": "production",
   "campaignId": "replace-with-campaign-id",
@@ -64,5 +64,6 @@
       "priceVerifiedAt": null,
       "prices": {}
     }
-  ]
+  ],
+  "subscriberLifetimeUpgrade": {"enabled": false}
 }

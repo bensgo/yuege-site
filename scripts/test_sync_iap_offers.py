@@ -57,7 +57,7 @@ class SyncTests(unittest.TestCase):
     def test_prices_and_cutoff(self):
         draft, report = synchronize(self.config, MockApple(self.fixtures), self.now)
         self.assertFalse(draft["enabled"])
-        self.assertEqual(draft["revision"], 2)
+        self.assertEqual(draft["revision"], self.config["revision"] + 1)
         offer = draft["offers"][0]
         self.assertEqual(offer["prices"]["USA"], {"currency": "USD", "price": "4.99"})
         self.assertEqual(offer["prices"]["JPN"], {"currency": "JPY", "price": "500"})
@@ -98,3 +98,26 @@ class SyncTests(unittest.TestCase):
     def test_foreign_pagination_host_rejected_before_http(self):
         with self.assertRaises(InvalidOffer):
             Apple("fixture").get("https://api.appstoreconnect.apple.com.evil.example/next")
+
+    def test_subscriber_offer_is_independent_and_imports_asc_prices(self):
+        config = json.loads(CONFIG.read_text())
+        config["subscriberLifetimeUpgrade"] = {
+            "enabled": True, "campaignId": "subscriber", "startsAt": "2026-12-15T00:00:00Z",
+            "endsAt": "2026-12-27T00:00:00Z", "appleOfferId": "O", "appleOfferReferenceName": "Welcome",
+            "audience": {"plans": ["monthly", "yearly"]},
+            "code": "Fixture123", "redeemURL": "https://apps.apple.com/redeem?ctx=offercodes&id=6812803369&code=Fixture123",
+            "storefronts": {"USA": {"currency": "USD", "offerPrice": "5.99"},
+                            "JPN": {"currency": "JPY", "offerPrice": "499"}}
+        }
+        attrs = self.fixtures["/v2/inAppPurchases/P/offerCodes?limit=200"]["data"][0]["attributes"]
+        attrs["customerEligibilities"] = ["ACTIVE_SPENDER", "CHURNED_SPENDER"]
+        draft, report = synchronize(config, MockApple(self.fixtures), self.now)
+        self.assertFalse(draft["enabled"])
+        self.assertEqual(draft["offers"], config["offers"])
+        self.assertEqual(draft["subscriberLifetimeUpgrade"]["storefronts"]["USA"]["offerPrice"], "4.99")
+        self.assertEqual(draft["subscriberLifetimeUpgrade"]["storefronts"]["JPN"]["offerPrice"], "500")
+        self.assertEqual(report["subscriberLifetimeUpgrade"]["territoryCount"], 2)
+        self.assertNotIn("Fixture123", str(report))
+        config["subscriberLifetimeUpgrade"]["redeemURL"] += "&id=1"
+        with self.assertRaises(InvalidOffer):
+            synchronize(config, MockApple(self.fixtures), self.now)
