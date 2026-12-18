@@ -1,0 +1,924 @@
+{
+  "locales": [
+    {
+      "id": "en",
+      "slug": "",
+      "tag": "en-US",
+      "name": "English (US)",
+      "short": "US",
+      "storefront": "us",
+      "text": null,
+      "labels": [
+        "Features",
+        "Reviews",
+        "Help",
+        "Privacy",
+        "Download",
+        "Language"
+      ],
+      "reviews": null
+    },
+    {
+      "id": "en-GB",
+      "slug": "en-GB",
+      "tag": "en-GB",
+      "name": "English (UK)",
+      "short": "UK",
+      "storefront": "gb",
+      "text": [
+        "iPhone photo cleaner & organiser",
+        "Make room for the photos that matter.",
+        "Swipe through your photo library, compare similar shots, find large files and compress photos or videos. Review your choices before deleting.",
+        "Features|Reviews|Help|Privacy|Download|Language|Original review|Translated excerpt|Feature request|More guides (English)",
+        "Organise with a swipe|Review photos one at a time and choose what to keep.|Similar photos|Compare similar shots before deciding what to remove.|Screenshots & large files|Find screenshots and large photos or videos.|Photo and video compression|Reduce file sizes on your device and check the result.|Your decision|Confirm selected photos before deletion.|On-device processing|Core photo organisation and compression take place on your iPhone.",
+        "What users say|Selected five-star App Store feedback from November–December 2026. Individual experiences and suggestions, not an aggregate rating or guaranteed savings.|Frequently asked questions|Is it free?|Free to download; some advanced features require Pro. Optional rewarded ads may provide extra allowance in supported versions. Check the app for current terms.|Will photos be deleted automatically?|No. Review the deletion selections yourself. If iCloud Photos is enabled, deletion may sync to other devices.|Can I contact the developer?|Send your question, app version and iOS version to the support email.|Full privacy policy (English)|See App Store reviews"
+      ],
+      "labels": [
+        "Features",
+        "Reviews",
+        "Help",
+        "Privacy",
+        "Download",
+        "Language",
+        "Original review",
+        "Translated excerpt",
+        "Feature request",
+        "More guides (English)"
+      ],
+      "reviews": [
+        "30GB saved.",
+        "Not only does it look good, but deleting is incredibly fast. I deleted 200 photos in a short time.",
+        "I'll organise photos like a little game in my spare time.",
+        "The interface is simple and easy to use, and there's a confirmation before cleanup.",
+        "It's like browsing through a photo album while filtering out unwanted photos. Very worthwhile.",
+        "Very useful, with a clean interface. It quickly identifies duplicate photos so you can compare them directly and delete them.",
+        "A must-have tool for iPhone.",
+        "Please add an AMOLED dark mode. I'd also like a more rounded font.",
+        "Super clean, works well on my iPhone. Caught a bunch of similar photos and duplicates other apps didn’t",
+        "Comparing similar photos is useful, and compressing photos and videos helps save space. No ads.",
+        "Managing a large photo library can quickly become overwhelming, and this app makes the whole process simple, fast, and enjoyable."
+      ]
+    },
+    {
+      "id": "de",
+      "slug": "de",
+      "tag": "de",
+      "name": "Deutsch",
+      "short": "DE",
+      "storefront": "de",
+      "text": [
+        "Foto-Cleaner & Foto-Organizer für iPhone",
+        "Schaffe Platz für die Fotos, die dir wichtig sind.",
+        "Wische durch deine Fotomediathek, vergleiche ähnliche Aufnahmen, finde große Dateien und komprimiere Fotos oder Videos. Prüfe deine Auswahl vor dem Löschen.",
+        "Funktionen|Bewertungen|Hilfe|Datenschutz|Laden|Sprache|Originalbewertung|Übersetzter Auszug|Funktionswunsch|Weitere Anleitungen (Englisch)",
+        "Fotos per Wischgeste sortieren|Prüfe jedes Foto einzeln und entscheide, was bleibt.|Ähnliche Fotos|Vergleiche ähnliche Aufnahmen vor dem Löschen.|Screenshots & große Dateien|Finde Screenshots und große Fotos oder Videos.|Foto- und Videokomprimierung|Verkleinere Dateien auf dem Gerät und prüfe das Ergebnis.|Du entscheidest|Bestätige die Auswahl vor dem Löschen.|Verarbeitung auf dem Gerät|Die grundlegende Fotoorganisation und Komprimierung erfolgen auf deinem iPhone.",
+        "Das sagen Nutzer|Ausgewählte 5-Sterne-Bewertungen aus dem App Store, November–Dezember 2026. Persönliche Erfahrungen und Wünsche, keine Gesamtbewertung oder garantierte Einsparung.|Häufige Fragen|Ist die App kostenlos?|Der Download ist kostenlos; einige erweiterte Funktionen erfordern Pro. Unterstützte Versionen bieten gegebenenfalls freiwillige Werbevideos für zusätzliches Kontingent. Aktuelle Bedingungen stehen in der App.|Werden Fotos automatisch gelöscht?|Nein. Prüfe die Lösch-Auswahl selbst. Bei aktivierten iCloud-Fotos kann die Löschung auf andere Geräte synchronisiert werden.|Wie erreiche ich den Entwickler?|Sende deine Frage sowie App- und iOS-Version an die Support-E-Mail.|Vollständige Datenschutzerklärung (Englisch)|App Store-Bewertungen"
+      ],
+      "labels": [
+        "Funktionen",
+        "Bewertungen",
+        "Hilfe",
+        "Datenschutz",
+        "Laden",
+        "Sprache",
+        "Originalbewertung",
+        "Übersetzter Auszug",
+        "Funktionswunsch",
+        "Weitere Anleitungen (Englisch)"
+      ],
+      "reviews": [
+        "30 GB gespart.",
+        "Es sieht nicht nur gut aus, das Löschen geht unglaublich schnell. In kurzer Zeit habe ich 200 Fotos gelöscht.",
+        "In meiner Freizeit werde ich Fotos wie in einem kleinen Spiel sortieren.",
+        "Die Oberfläche ist übersichtlich und einfach zu bedienen; vor dem Aufräumen gibt es eine Bestätigung.",
+        "Wie beim Durchblättern eines Fotoalbums sortiert man unerwünschte Bilder aus. Sehr sinnvoll.",
+        "Sehr praktisch, übersichtlich und erkennt doppelte Fotos schnell, sodass man sie direkt vergleichen und löschen kann.",
+        "Ein unverzichtbares Werkzeug fürs iPhone.",
+        "Bitte einen AMOLED-Dunkelmodus hinzufügen. Ich hätte auch gern eine rundere Schrift.",
+        "Sehr übersichtlich, läuft gut auf meinem iPhone. Findet viele ähnliche und doppelte Fotos, die andere Apps nicht gefunden haben.",
+        "Ähnliche Fotos vergleichen und Fotos und Videos komprimieren ist sehr praktisch. Keine Werbung.",
+        "Eine große Fotomediathek kann schnell überfordern. Diese App macht alles einfach, schnell und angenehm."
+      ]
+    },
+    {
+      "id": "fr",
+      "slug": "fr",
+      "tag": "fr",
+      "name": "Français",
+      "short": "FR",
+      "storefront": "fr",
+      "text": [
+        "Nettoyeur et organisateur de photos pour iPhone",
+        "Faites de la place pour les photos qui comptent.",
+        "Parcourez vos photos d’un geste, comparez les images similaires, trouvez les gros fichiers et compressez photos ou vidéos. Vérifiez votre sélection avant suppression.",
+        "Fonctions|Avis|Aide|Confidentialité|Télécharger|Langue|Avis original|Extrait traduit|Suggestion de fonctionnalité|Autres guides (anglais)",
+        "Triez d’un geste|Examinez chaque photo et choisissez celles à garder.|Photos similaires|Comparez les clichés avant de décider lesquels supprimer.|Captures et gros fichiers|Repérez les captures, photos et vidéos volumineuses.|Compression photo et vidéo|Réduisez la taille des fichiers sur votre appareil et vérifiez le résultat.|Vous décidez|Confirmez votre sélection avant toute suppression.|Traitement sur l’appareil|L’organisation et la compression principales s’effectuent sur votre iPhone.",
+        "Ce que disent les utilisateurs|Avis App Store cinq étoiles sélectionnés, novembre–décembre 2026. Expériences et suggestions individuelles, pas une note globale ni une économie garantie.|Questions fréquentes|L’application est-elle gratuite ?|Téléchargement gratuit ; certaines fonctions avancées nécessitent Pro. Les versions compatibles peuvent proposer des publicités facultatives pour obtenir un quota supplémentaire. Consultez les conditions dans l’app.|Les photos sont-elles supprimées automatiquement ?|Non. Vérifiez vous-même la sélection. Si Photos iCloud est activé, les suppressions peuvent se synchroniser sur d’autres appareils.|Comment contacter le développeur ?|Envoyez votre question ainsi que les versions de l’app et d’iOS à l’adresse d’assistance.|Politique de confidentialité complète (anglais)|Avis sur l’App Store"
+      ],
+      "labels": [
+        "Fonctions",
+        "Avis",
+        "Aide",
+        "Confidentialité",
+        "Télécharger",
+        "Langue",
+        "Avis original",
+        "Extrait traduit",
+        "Suggestion de fonctionnalité",
+        "Autres guides (anglais)"
+      ],
+      "reviews": [
+        "30 Go économisés.",
+        "Non seulement l’app est belle, mais la suppression est incroyablement rapide. J’ai supprimé 200 photos en peu de temps.",
+        "Je vais organiser mes photos comme un petit jeu pendant mon temps libre.",
+        "L’interface est simple et facile à utiliser, avec une confirmation avant le nettoyage.",
+        "Comme lorsqu’on feuillette un album, on écarte les photos indésirables. Très utile.",
+        "Très pratique, interface épurée, repère vite les doublons pour les comparer et les supprimer directement.",
+        "Un outil indispensable pour iPhone.",
+        "Ajoutez un mode sombre AMOLED, s’il vous plaît. J’aimerais aussi une police plus arrondie.",
+        "Très épuré, fonctionne bien sur mon iPhone. A trouvé beaucoup de photos similaires et de doublons que d’autres apps n’avaient pas détectés.",
+        "Comparer les photos similaires et compresser photos et vidéos est très pratique. Pas de publicité.",
+        "Gérer une grande photothèque peut vite devenir écrasant ; cette app rend tout simple, rapide et agréable."
+      ]
+    },
+    {
+      "id": "es-ES",
+      "slug": "es-ES",
+      "tag": "es-ES",
+      "name": "Español (España)",
+      "short": "ES",
+      "storefront": "es",
+      "text": [
+        "Limpiador y organizador de fotos para iPhone",
+        "Haz espacio para las fotos que importan.",
+        "Desliza para revisar tu fototeca, compara fotos similares, encuentra archivos grandes y comprime fotos o vídeos. Revisa tu selección antes de borrar.",
+        "Funciones|Reseñas|Ayuda|Privacidad|Descargar|Idioma|Reseña original|Extracto traducido|Sugerencia de función|Más guías (inglés)",
+        "Ordena deslizando|Revisa las fotos una a una y elige cuáles conservar.|Fotos similares|Compara imágenes similares antes de eliminar.|Capturas y archivos grandes|Encuentra capturas, fotos y vídeos de gran tamaño.|Compresión de fotos y vídeos|Reduce el tamaño de los archivos en tu dispositivo y comprueba el resultado.|Tú decides|Confirma la selección antes de borrar.|Procesamiento en el dispositivo|La organización y compresión principales se realizan en tu iPhone.",
+        "Opiniones de usuarios|Reseñas de cinco estrellas seleccionadas del App Store, noviembre–diciembre de 2026. Experiencias y sugerencias individuales; no son una valoración global ni garantizan el ahorro.|Preguntas frecuentes|¿Es gratis?|La descarga es gratuita; algunas funciones avanzadas requieren Pro. Las versiones compatibles pueden ofrecer anuncios opcionales para conseguir cuota adicional. Consulta las condiciones en la app.|¿Se borran fotos automáticamente?|No. Revisa tú mismo la selección. Si Fotos en iCloud está activado, el borrado puede sincronizarse con otros dispositivos.|¿Cómo contacto con el desarrollador?|Envía tu pregunta, versión de la app y de iOS al correo de soporte.|Política de privacidad completa (inglés)|Reseñas del App Store"
+      ],
+      "labels": [
+        "Funciones",
+        "Reseñas",
+        "Ayuda",
+        "Privacidad",
+        "Descargar",
+        "Idioma",
+        "Reseña original",
+        "Extracto traducido",
+        "Sugerencia de función",
+        "Más guías (inglés)"
+      ],
+      "reviews": [
+        "30 GB ahorrados.",
+        "No solo es bonita: permite borrar a una velocidad increíble. Eliminé 200 fotos en poco tiempo.",
+        "Organizaré las fotos como si fuera un pequeño juego en mi tiempo libre.",
+        "La interfaz es sencilla y fácil de usar; hay una confirmación antes de limpiar.",
+        "Es como hojear un álbum y descartar las fotos que no quieres. Muy útil.",
+        "Muy práctica, con una interfaz sencilla. Detecta rápidamente fotos duplicadas para compararlas y eliminarlas.",
+        "Una herramienta imprescindible para iPhone.",
+        "Por favor, añadid un modo oscuro AMOLED. También me gustaría una letra más redondeada.",
+        "Muy limpia, funciona bien en mi iPhone. Encontró muchas fotos similares y duplicadas que otras apps no encontraron.",
+        "Comparar fotos similares y comprimir fotos y vídeos resulta muy útil. Sin anuncios.",
+        "Gestionar una fototeca grande puede ser abrumador, y esta app hace que todo sea sencillo, rápido y agradable."
+      ]
+    },
+    {
+      "id": "es-MX",
+      "slug": "es-MX",
+      "tag": "es-MX",
+      "name": "Español (México)",
+      "short": "MX",
+      "storefront": "mx",
+      "text": [
+        "Limpiador y organizador de fotos para iPhone",
+        "Libera espacio para las fotos que importan.",
+        "Desliza para revisar tu biblioteca de fotos, compara fotos similares, encuentra archivos grandes y comprime fotos o videos. Revisa tu selección antes de eliminar.",
+        "Funciones|Reseñas|Ayuda|Privacidad|Descargar|Idioma|Reseña original|Extracto traducido|Sugerencia de función|Más guías (inglés)",
+        "Ordena deslizando|Revisa las fotos una a una y elige cuáles conservar.|Fotos similares|Compara imágenes similares antes de eliminar.|Capturas y archivos grandes|Encuentra capturas, fotos y videos de gran tamaño.|Compresión de fotos y videos|Reduce el tamaño de los archivos en tu dispositivo y comprueba el resultado.|Tú decides|Confirma la selección antes de eliminar.|Procesamiento en el dispositivo|La organización y compresión principales se realizan en tu iPhone.",
+        "Opiniones de usuarios|Reseñas de cinco estrellas seleccionadas del App Store, noviembre–diciembre de 2026. Experiencias y sugerencias individuales; no son una valoración global ni garantizan el ahorro.|Preguntas frecuentes|¿Es gratis?|La descarga es gratuita; algunas funciones avanzadas requieren Pro. Las versiones compatibles pueden ofrecer anuncios opcionales para conseguir cupo adicional. Consulta las condiciones en la app.|¿Se borran fotos automáticamente?|No. Revisa tú mismo la selección. Si Fotos en iCloud está activado, el borrado puede sincronizarse con otros dispositivos.|¿Cómo contacto con el desarrollador?|Envía tu pregunta, versión de la app y de iOS al correo de soporte.|Política de privacidad completa (inglés)|Reseñas del App Store"
+      ],
+      "labels": [
+        "Funciones",
+        "Reseñas",
+        "Ayuda",
+        "Privacidad",
+        "Descargar",
+        "Idioma",
+        "Reseña original",
+        "Extracto traducido",
+        "Sugerencia de función",
+        "Más guías (inglés)"
+      ],
+      "reviews": [
+        "30 GB ahorrados.",
+        "No solo es bonita: permite borrar a una velocidad increíble. Eliminé 200 fotos en poco tiempo.",
+        "Organizaré las fotos como si fuera un pequeño juego en mi tiempo libre.",
+        "La interfaz es sencilla y fácil de usar; hay una confirmación antes de limpiar.",
+        "Es como hojear un álbum y descartar las fotos que no quieres. Muy útil.",
+        "Muy práctica, con una interfaz sencilla. Detecta rápidamente fotos duplicadas para compararlas y eliminarlas.",
+        "Una herramienta imprescindible para iPhone.",
+        "Por favor, agreguen un modo oscuro AMOLED. También me gustaría una letra más redondeada.",
+        "Muy limpia, funciona bien en mi iPhone. Encontró muchas fotos similares y duplicadas que otras apps no encontraron.",
+        "Comparar fotos similares y comprimir fotos y videos resulta muy útil. Sin anuncios.",
+        "Gestionar una biblioteca de fotos grande puede ser abrumador, y esta app hace que todo sea sencillo, rápido y agradable."
+      ]
+    },
+    {
+      "id": "pt-BR",
+      "slug": "pt-BR",
+      "tag": "pt-BR",
+      "name": "Português (Brasil)",
+      "short": "PT",
+      "storefront": "br",
+      "text": [
+        "Limpador e organizador de fotos para iPhone",
+        "Abra espaço para as fotos que importam.",
+        "Deslize pela fototeca, compare fotos semelhantes, encontre arquivos grandes e compacte fotos ou vídeos. Revise sua seleção antes de excluir.",
+        "Recursos|Avaliações|Ajuda|Privacidade|Baixar|Idioma|Avaliação original|Trecho traduzido|Sugestão de recurso|Mais guias (inglês)",
+        "Organize deslizando|Revise uma foto de cada vez e escolha o que manter.|Fotos semelhantes|Compare fotos parecidas antes de excluir.|Capturas e arquivos grandes|Encontre capturas de tela, fotos e vídeos grandes.|Compressão de fotos e vídeos|Reduza o tamanho dos arquivos no aparelho e confira o resultado.|Você decide|Confirme a seleção antes de excluir.|Processamento no aparelho|A organização e a compressão principais ocorrem no seu iPhone.",
+        "O que os usuários dizem|Avaliações selecionadas de cinco estrelas na App Store, novembro–dezembro de 2026. Experiências e sugestões individuais, não uma nota geral nem economia garantida.|Perguntas frequentes|É gratuito?|O download é gratuito; alguns recursos avançados exigem Pro. Versões compatíveis podem oferecer anúncios opcionais para obter uma cota adicional. Confira as condições no app.|As fotos são excluídas automaticamente?|Não. Revise a seleção você mesmo. Se Fotos do iCloud estiver ativado, a exclusão poderá ser sincronizada em outros dispositivos.|Como contatar o desenvolvedor?|Envie a dúvida e as versões do app e do iOS ao e-mail de suporte.|Política de privacidade completa (inglês)|Avaliações na App Store"
+      ],
+      "labels": [
+        "Recursos",
+        "Avaliações",
+        "Ajuda",
+        "Privacidade",
+        "Baixar",
+        "Idioma",
+        "Avaliação original",
+        "Trecho traduzido",
+        "Sugestão de recurso",
+        "Mais guias (inglês)"
+      ],
+      "reviews": [
+        "30 GB economizados.",
+        "Além de bonito, é incrivelmente rápido para excluir. Apaguei 200 fotos em pouco tempo.",
+        "Vou organizar as fotos como um joguinho no meu tempo livre.",
+        "A interface é simples e fácil de usar, com confirmação antes da limpeza.",
+        "É como folhear um álbum, separando as fotos que não quero. Muito útil.",
+        "Muito prático, interface simples, identifica rapidamente fotos duplicadas para comparar e excluir.",
+        "Uma ferramenta indispensável para iPhone.",
+        "Por favor, adicionem um modo escuro AMOLED. Também gostaria de uma fonte mais arredondada.",
+        "Muito limpo, funciona bem no meu iPhone. Encontrou várias fotos semelhantes e duplicadas que outros apps não encontraram.",
+        "Comparar fotos semelhantes e compactar fotos e vídeos é muito útil. Sem anúncios.",
+        "Gerenciar uma fototeca grande pode ser cansativo, e este app torna tudo simples, rápido e agradável."
+      ]
+    },
+    {
+      "id": "it",
+      "slug": "it",
+      "tag": "it",
+      "name": "Italiano",
+      "short": "IT",
+      "storefront": "it",
+      "text": [
+        "Pulizia e organizzazione foto per iPhone",
+        "Fai spazio alle foto che contano.",
+        "Scorri la libreria, confronta foto simili, trova file grandi e comprimi foto o video. Rivedi la selezione prima di eliminare.",
+        "Funzioni|Recensioni|Aiuto|Privacy|Scarica|Lingua|Recensione originale|Estratto tradotto|Richiesta di funzionalità|Altre guide (inglese)",
+        "Organizza con un gesto|Rivedi una foto alla volta e scegli cosa tenere.|Foto simili|Confronta gli scatti simili prima di eliminarli.|Screenshot e file grandi|Trova screenshot, foto e video di grandi dimensioni.|Compressione di foto e video|Riduci le dimensioni dei file sul dispositivo e verifica il risultato.|Decidi tu|Conferma la selezione prima dell’eliminazione.|Elaborazione sul dispositivo|L’organizzazione e la compressione principali avvengono sul tuo iPhone.",
+        "Cosa dicono gli utenti|Recensioni a cinque stelle selezionate dall’App Store, novembre–dicembre 2026. Esperienze e suggerimenti individuali, non una valutazione complessiva né un risparmio garantito.|Domande frequenti|È gratuita?|Il download è gratuito; alcune funzioni avanzate richiedono Pro. Le versioni compatibili possono offrire pubblicità facoltativa per ottenere una quota aggiuntiva. Verifica le condizioni nell’app.|Le foto vengono eliminate automaticamente?|No. Controlla personalmente la selezione. Se Foto di iCloud è attivo, l’eliminazione può sincronizzarsi su altri dispositivi.|Come contatto lo sviluppatore?|Invia la domanda e le versioni dell’app e di iOS all’indirizzo di supporto.|Informativa privacy completa (inglese)|Recensioni sull’App Store"
+      ],
+      "labels": [
+        "Funzioni",
+        "Recensioni",
+        "Aiuto",
+        "Privacy",
+        "Scarica",
+        "Lingua",
+        "Recensione originale",
+        "Estratto tradotto",
+        "Richiesta di funzionalità",
+        "Altre guide (inglese)"
+      ],
+      "reviews": [
+        "30 GB risparmiati.",
+        "Non solo è bella, ma eliminare è incredibilmente rapido. Ho eliminato 200 foto in poco tempo.",
+        "Organizzerò le foto come un piccolo gioco nel tempo libero.",
+        "L’interfaccia è semplice e comoda, con una conferma prima della pulizia.",
+        "È come sfogliare un album e scartare le foto indesiderate. Davvero utile.",
+        "Molto pratica, interfaccia semplice, identifica rapidamente i duplicati per confrontarli ed eliminarli.",
+        "Uno strumento indispensabile per iPhone.",
+        "Aggiungete una modalità scura AMOLED, per favore. Vorrei anche un font più arrotondato.",
+        "Molto pulita, funziona bene sul mio iPhone. Ha trovato molte foto simili e duplicate sfuggite ad altre app.",
+        "Confrontare foto simili e comprimere foto e video è molto utile. Senza pubblicità.",
+        "Gestire una grande libreria fotografica può diventare impegnativo; questa app rende tutto semplice, veloce e piacevole."
+      ]
+    },
+    {
+      "id": "nl",
+      "slug": "nl",
+      "tag": "nl",
+      "name": "Nederlands",
+      "short": "NL",
+      "storefront": "nl",
+      "text": [
+        "Foto-opruimer en organizer voor iPhone",
+        "Maak ruimte voor de foto’s die ertoe doen.",
+        "Veeg door je fotobibliotheek, vergelijk vergelijkbare foto’s, vind grote bestanden en comprimeer foto’s of video’s. Controleer je selectie voordat je verwijdert.",
+        "Functies|Beoordelingen|Hulp|Privacy|Download|Taal|Originele beoordeling|Vertaald fragment|Functieverzoek|Meer handleidingen (Engels)",
+        "Sorteer door te vegen|Bekijk foto’s één voor één en kies wat je bewaart.|Vergelijkbare foto’s|Vergelijk opnamen voordat je ze verwijdert.|Screenshots en grote bestanden|Vind screenshots, grote foto’s en video’s.|Foto- en videocompressie|Verklein bestanden op je apparaat en controleer het resultaat.|Jij beslist|Bevestig je selectie voordat je iets verwijdert.|Verwerking op het apparaat|De belangrijkste ordenings- en compressiefuncties werken op je iPhone.",
+        "Wat gebruikers zeggen|Geselecteerde vijfsterrenbeoordelingen uit de App Store, november–december 2026. Individuele ervaringen en suggesties, geen totaalscore of gegarandeerde besparing.|Veelgestelde vragen|Is het gratis?|Gratis te downloaden; sommige geavanceerde functies vereisen Pro. Ondersteunde versies kunnen optionele advertenties bieden voor extra tegoed. Bekijk de actuele voorwaarden in de app.|Worden foto’s automatisch verwijderd?|Nee. Controleer zelf je selectie. Met iCloud-foto’s ingeschakeld kan verwijdering naar andere apparaten synchroniseren.|Hoe bereik ik de ontwikkelaar?|Stuur je vraag, appversie en iOS-versie naar het supportadres.|Volledig privacybeleid (Engels)|App Store-beoordelingen"
+      ],
+      "labels": [
+        "Functies",
+        "Beoordelingen",
+        "Hulp",
+        "Privacy",
+        "Download",
+        "Taal",
+        "Originele beoordeling",
+        "Vertaald fragment",
+        "Functieverzoek",
+        "Meer handleidingen (Engels)"
+      ],
+      "reviews": [
+        "30 GB bespaard.",
+        "Het ziet er niet alleen goed uit, verwijderen gaat ook ongelooflijk snel. In korte tijd verwijderde ik 200 foto’s.",
+        "Ik ga foto’s in mijn vrije tijd ordenen als een klein spelletje.",
+        "De interface is eenvoudig en makkelijk te gebruiken, met een bevestiging vóór het opruimen.",
+        "Net alsof je door een fotoalbum bladert en ongewenste foto’s eruit haalt. Heel nuttig.",
+        "Erg handig, overzichtelijk en vindt dubbele foto’s snel zodat je ze direct kunt vergelijken en verwijderen.",
+        "Een onmisbare tool voor de iPhone.",
+        "Voeg alsjeblieft een AMOLED-donkere modus toe. Ik zou ook graag een ronder lettertype willen.",
+        "Heel overzichtelijk, werkt goed op mijn iPhone. Vond veel vergelijkbare en dubbele foto’s die andere apps niet vonden.",
+        "Vergelijkbare foto’s vergelijken en foto’s en video’s comprimeren is heel handig. Geen advertenties.",
+        "Een grote fotobibliotheek beheren kan overweldigend zijn; deze app maakt het eenvoudig, snel en plezierig."
+      ]
+    },
+    {
+      "id": "pl",
+      "slug": "pl",
+      "tag": "pl",
+      "name": "Polski",
+      "short": "PL",
+      "storefront": "pl",
+      "text": [
+        "Czyszczenie i porządkowanie zdjęć na iPhonie",
+        "Zrób miejsce na zdjęcia, które są ważne.",
+        "Przesuwaj zdjęcia, porównuj podobne ujęcia, znajdź duże pliki i kompresuj zdjęcia lub filmy. Sprawdź wybór przed usunięciem.",
+        "Funkcje|Opinie|Pomoc|Prywatność|Pobierz|Język|Oryginalna opinia|Przetłumaczony fragment|Propozycja funkcji|Więcej poradników (angielski)",
+        "Porządkuj przesuwaniem|Przeglądaj zdjęcia pojedynczo i wybieraj, które zachować.|Podobne zdjęcia|Porównaj podobne ujęcia przed usunięciem.|Zrzuty i duże pliki|Znajdź zrzuty ekranu oraz duże zdjęcia i filmy.|Kompresja zdjęć i filmów|Zmniejsz rozmiar plików na urządzeniu i sprawdź wynik.|Ty decydujesz|Potwierdź wybór przed usunięciem.|Przetwarzanie na urządzeniu|Podstawowe porządkowanie i kompresja odbywają się na iPhonie.",
+        "Opinie użytkowników|Wybrane pięciogwiazdkowe opinie z App Store, listopad–grudzień 2026. Indywidualne doświadczenia i sugestie, nie ocena zbiorcza ani gwarancja oszczędności.|Częste pytania|Czy aplikacja jest darmowa?|Pobranie jest darmowe; niektóre zaawansowane funkcje wymagają Pro. Obsługiwane wersje mogą oferować opcjonalne reklamy w zamian za dodatkowy limit. Sprawdź warunki w aplikacji.|Czy zdjęcia są usuwane automatycznie?|Nie. Sprawdź samodzielnie wybór. Przy włączonych Zdjęciach iCloud usunięcie może synchronizować się z innymi urządzeniami.|Jak skontaktować się z twórcą?|Wyślij pytanie oraz wersje aplikacji i iOS na adres pomocy.|Pełna polityka prywatności (angielski)|Opinie w App Store"
+      ],
+      "labels": [
+        "Funkcje",
+        "Opinie",
+        "Pomoc",
+        "Prywatność",
+        "Pobierz",
+        "Język",
+        "Oryginalna opinia",
+        "Przetłumaczony fragment",
+        "Propozycja funkcji",
+        "Więcej poradników (angielski)"
+      ],
+      "reviews": [
+        "Oszczędzone 30 GB.",
+        "Nie tylko dobrze wygląda, ale też usuwa niesamowicie szybko. W krótkim czasie usunęłam lub usunąłem 200 zdjęć.",
+        "W wolnym czasie będę porządkować zdjęcia jak w grze.",
+        "Interfejs jest prosty i wygodny, a przed czyszczeniem pojawia się potwierdzenie.",
+        "To jak przeglądanie albumu i wybieranie zbędnych zdjęć. Bardzo przydatne.",
+        "Bardzo wygodne, prosty interfejs, szybko wykrywa duplikaty, które można porównać i usunąć.",
+        "Niezbędne narzędzie na iPhone’a.",
+        "Proszę dodać tryb ciemny AMOLED. Chcę też bardziej zaokrągloną czcionkę.",
+        "Bardzo przejrzysta, dobrze działa na moim iPhonie. Znalazła sporo podobnych zdjęć i duplikatów pominiętych przez inne aplikacje.",
+        "Porównywanie podobnych zdjęć i kompresja zdjęć oraz filmów są bardzo przydatne. Bez reklam.",
+        "Zarządzanie dużą fototeką może przytłaczać; ta aplikacja sprawia, że wszystko jest proste, szybkie i przyjemne."
+      ]
+    },
+    {
+      "id": "tr",
+      "slug": "tr",
+      "tag": "tr",
+      "name": "Türkçe",
+      "short": "TR",
+      "storefront": "tr",
+      "text": [
+        "iPhone için fotoğraf temizleme ve düzenleme",
+        "Önemli fotoğraflara yer aç.",
+        "Fotoğrafları kaydırarak incele, benzer çekimleri karşılaştır, büyük dosyaları bul ve fotoğraf veya videoları sıkıştır. Silmeden önce seçimini kontrol et.",
+        "Özellikler|Yorumlar|Yardım|Gizlilik|İndir|Dil|Orijinal yorum|Çevrilmiş alıntı|Özellik talebi|Diğer rehberler (İngilizce)",
+        "Kaydırarak düzenle|Fotoğrafları tek tek incele ve saklamak istediklerini seç.|Benzer fotoğraflar|Silmeden önce benzer çekimleri karşılaştır.|Ekran görüntüleri ve büyük dosyalar|Ekran görüntülerini, büyük fotoğraf ve videoları bul.|Fotoğraf ve video sıkıştırma|Dosya boyutunu cihazda küçült ve sonucu kontrol et.|Karar senin|Silmeden önce seçimi onayla.|Cihazda işleme|Temel düzenleme ve sıkıştırma iPhone’unda yapılır.",
+        "Kullanıcılar ne diyor?|Kasım–Aralık 2026 tarihli seçilmiş beş yıldızlı App Store yorumları. Bireysel deneyim ve önerilerdir; genel puan veya tasarruf garantisi değildir.|Sık sorulan sorular|Ücretsiz mi?|İndirmesi ücretsizdir; bazı gelişmiş özellikler Pro gerektirir. Desteklenen sürümlerde ek kota için isteğe bağlı reklamlar sunulabilir. Güncel koşulları uygulamada kontrol et.|Fotoğraflar otomatik silinir mi?|Hayır. Seçimini kendin kontrol et. iCloud Fotoğrafları açıksa silme diğer cihazlara eşitlenebilir.|Geliştiriciye nasıl ulaşabilirim?|Sorunu, uygulama ve iOS sürümlerini destek e-postasına gönder.|Tam gizlilik politikası (İngilizce)|App Store yorumları"
+      ],
+      "labels": [
+        "Özellikler",
+        "Yorumlar",
+        "Yardım",
+        "Gizlilik",
+        "İndir",
+        "Dil",
+        "Orijinal yorum",
+        "Çevrilmiş alıntı",
+        "Özellik talebi",
+        "Diğer rehberler (İngilizce)"
+      ],
+      "reviews": [
+        "30 GB tasarruf ettim.",
+        "Sadece güzel görünmüyor, silme işlemi de inanılmaz hızlı. Kısa sürede 200 fotoğraf sildim.",
+        "Boş zamanımda fotoğrafları küçük bir oyun gibi düzenleyeceğim.",
+        "Arayüz sade ve kullanımı kolay; temizlemeden önce onay var.",
+        "Bir albümü karıştırır gibi istenmeyen fotoğrafları ayıklamak çok anlamlı.",
+        "Çok kullanışlı, arayüz sade; yinelenen fotoğrafları hızla bulup karşılaştırarak silebiliyorum.",
+        "iPhone için vazgeçilmez bir araç.",
+        "Lütfen AMOLED koyu mod ekleyin. Daha yuvarlak bir yazı tipi de isterim.",
+        "Çok sade, iPhone’umda iyi çalışıyor. Diğer uygulamaların bulamadığı pek çok benzer ve yinelenen fotoğrafı buldu.",
+        "Benzer fotoğrafları karşılaştırmak ve fotoğraf ile video sıkıştırmak çok faydalı. Reklam yok.",
+        "Büyük bir fotoğraf arşivini yönetmek bunaltıcı olabilir; bu uygulama her şeyi basit, hızlı ve keyifli kılıyor."
+      ]
+    },
+    {
+      "id": "ar",
+      "slug": "ar",
+      "tag": "ar",
+      "name": "العربية",
+      "short": "AR",
+      "storefront": "sa",
+      "text": [
+        "تنظيف الصور وتنظيمها على iPhone",
+        "وفّر مساحة للصور التي تهمك.",
+        "تصفّح مكتبة الصور بالسحب، وقارن الصور المتشابهة، واعثر على الملفات الكبيرة واضغط الصور أو الفيديوهات. راجع اختياراتك قبل الحذف.",
+        "الميزات|التقييمات|المساعدة|الخصوصية|تنزيل|اللغة|التقييم الأصلي|مقتطف مترجم|طلب ميزة|المزيد من الأدلة (بالإنجليزية)",
+        "نظّم بالسحب|راجع الصور واحدة تلو الأخرى واختر ما تريد الاحتفاظ به.|الصور المتشابهة|قارن اللقطات المتشابهة قبل الحذف.|لقطات الشاشة والملفات الكبيرة|اعثر على لقطات الشاشة والصور والفيديوهات الكبيرة.|ضغط الصور والفيديو|قلّل حجم الملفات على جهازك وراجع النتيجة.|القرار لك|أكّد اختيارك قبل الحذف.|المعالجة على الجهاز|تتم عمليات التنظيم والضغط الأساسية على iPhone نفسه.",
+        "آراء المستخدمين|تقييمات مختارة بخمس نجوم من App Store، نوفمبر–ديسمبر 2026. تجارب واقتراحات فردية وليست تقييمًا إجماليًا أو ضمانًا لتوفير المساحة.|الأسئلة الشائعة|هل التطبيق مجاني؟|التنزيل مجاني؛ بعض الميزات المتقدمة تتطلب Pro. قد توفر الإصدارات المدعومة إعلانات اختيارية للحصول على حصة إضافية. راجع الشروط داخل التطبيق.|هل تُحذف الصور تلقائيًا؟|لا. راجع اختياراتك بنفسك. عند تفعيل صور iCloud قد يتزامن الحذف مع أجهزة أخرى.|كيف أتواصل مع المطوّر؟|أرسل سؤالك وإصدار التطبيق وiOS إلى بريد الدعم.|سياسة الخصوصية الكاملة (بالإنجليزية)|تقييمات App Store"
+      ],
+      "labels": [
+        "الميزات",
+        "التقييمات",
+        "المساعدة",
+        "الخصوصية",
+        "تنزيل",
+        "اللغة",
+        "التقييم الأصلي",
+        "مقتطف مترجم",
+        "طلب ميزة",
+        "المزيد من الأدلة (بالإنجليزية)"
+      ],
+      "reviews": [
+        "وفّرت 30 جيجابايت.",
+        "ليس التطبيق جميلًا فحسب، بل الحذف سريع بشكل مذهل. حذفت 200 صورة في وقت قصير.",
+        "سأرتّب الصور في وقت فراغي كأنها لعبة صغيرة.",
+        "الواجهة بسيطة وسهلة الاستخدام، وهناك تأكيد قبل التنظيف.",
+        "مثل تصفّح ألبوم الصور وفرز الصور غير المرغوب فيها. مفيد جدًا.",
+        "مفيد جدًا، والواجهة بسيطة، ويعثر سريعًا على الصور المكررة لمقارنتها وحذفها.",
+        "أداة لا غنى عنها لهاتف iPhone.",
+        "يرجى إضافة وضع داكن AMOLED. وأود أيضًا خطًا أكثر استدارة.",
+        "واجهة نظيفة، يعمل جيدًا على iPhone. عثر على صور متشابهة ومكررة كثيرة لم تجدها تطبيقات أخرى.",
+        "مقارنة الصور المتشابهة وضغط الصور والفيديوهات مفيدان جدًا. بلا إعلانات.",
+        "إدارة مكتبة صور كبيرة قد تكون مرهقة، وهذا التطبيق يجعل العملية بسيطة وسريعة وممتعة."
+      ]
+    },
+    {
+      "id": "ru",
+      "slug": "ru",
+      "tag": "ru",
+      "name": "Русский",
+      "short": "RU",
+      "storefront": "ru",
+      "text": [
+        "Очистка и организация фотографий на iPhone",
+        "Освободите место для важных фотографий.",
+        "Просматривайте медиатеку свайпами, сравнивайте похожие кадры, находите большие файлы и сжимайте фото или видео. Проверяйте выбор перед удалением.",
+        "Функции|Отзывы|Помощь|Конфиденциальность|Скачать|Язык|Оригинал отзыва|Переведённый отрывок|Пожелание функции|Другие инструкции (английский)",
+        "Сортировка свайпами|Просматривайте фотографии по одной и выбирайте, что сохранить.|Похожие фотографии|Сравнивайте похожие кадры перед удалением.|Снимки экрана и большие файлы|Находите скриншоты, большие фото и видео.|Сжатие фото и видео|Уменьшайте размер файлов на устройстве и проверяйте результат.|Решаете вы|Подтвердите выбор перед удалением.|Обработка на устройстве|Основные функции организации и сжатия работают на iPhone.",
+        "Что говорят пользователи|Избранные пятизвёздочные отзывы App Store, ноябрь–декабрь 2026 года. Индивидуальные впечатления и предложения, не общая оценка и не гарантия экономии места.|Частые вопросы|Это бесплатно?|Скачать можно бесплатно; некоторые расширенные функции требуют Pro. В поддерживаемых версиях может быть доступна необязательная реклама за дополнительный лимит. Условия уточняйте в приложении.|Фото удаляются автоматически?|Нет. Вы сами проверяете выбор. Если включены «Фото iCloud», удаление может синхронизироваться с другими устройствами.|Как связаться с разработчиком?|Отправьте вопрос, версию приложения и iOS на адрес поддержки.|Полная политика конфиденциальности (английский)|Отзывы в App Store"
+      ],
+      "labels": [
+        "Функции",
+        "Отзывы",
+        "Помощь",
+        "Конфиденциальность",
+        "Скачать",
+        "Язык",
+        "Оригинал отзыва",
+        "Переведённый отрывок",
+        "Пожелание функции",
+        "Другие инструкции (английский)"
+      ],
+      "reviews": [
+        "Сэкономлено 30 ГБ.",
+        "Приложение не только красивое, но и удаляет невероятно быстро. 200 фотографий за короткое время.",
+        "Буду сортировать фото в свободное время, как в небольшой игре.",
+        "Интерфейс простой и удобный, перед очисткой есть подтверждение.",
+        "Как будто листаешь альбом и отбираешь ненужные фотографии. Очень полезно.",
+        "Удобно, простой интерфейс, быстро находит дубликаты для сравнения и удаления.",
+        "Незаменимый инструмент для iPhone.",
+        "Пожалуйста, добавьте тёмный режим AMOLED. Хотелось бы и более округлый шрифт.",
+        "Очень аккуратное приложение, хорошо работает на iPhone. Нашло много похожих фото и дубликатов, пропущенных другими приложениями.",
+        "Сравнивать похожие фото и сжимать фото и видео очень удобно. Без рекламы.",
+        "Большая фототека может перегружать, а приложение делает процесс простым, быстрым и приятным."
+      ]
+    },
+    {
+      "id": "uk",
+      "slug": "uk",
+      "tag": "uk",
+      "name": "Українська",
+      "short": "UKR",
+      "storefront": "ua",
+      "text": [
+        "Очищення та впорядкування фотографій на iPhone",
+        "Звільніть місце для важливих фотографій.",
+        "Гортайте фототеку, порівнюйте схожі кадри, знаходьте великі файли та стискайте фото чи відео. Перевіряйте вибір перед видаленням.",
+        "Функції|Відгуки|Допомога|Конфіденційність|Завантажити|Мова|Оригінал відгуку|Перекладений уривок|Пропозиція функції|Інші посібники (англійською)",
+        "Сортування жестами|Переглядайте фото по одному й обирайте, що зберегти.|Схожі фотографії|Порівнюйте схожі кадри перед видаленням.|Знімки екрана та великі файли|Знаходьте знімки екрана, великі фото й відео.|Стиснення фото та відео|Зменшуйте розмір файлів на пристрої та перевіряйте результат.|Ви вирішуєте|Підтвердьте вибір перед видаленням.|Обробка на пристрої|Основні функції впорядкування та стиснення працюють на iPhone.",
+        "Що кажуть користувачі|Вибрані п’ятизіркові відгуки App Store, листопад–грудень 2026 року. Особисті враження та пропозиції, а не загальна оцінка чи гарантія економії місця.|Поширені запитання|Це безкоштовно?|Завантаження безкоштовне; деякі розширені функції потребують Pro. У підтримуваних версіях можуть бути необов’язкові рекламні ролики за додатковий ліміт. Умови дивіться в застосунку.|Фото видаляються автоматично?|Ні. Перевірте свій вибір. Якщо ввімкнено «Фото iCloud», видалення може синхронізуватися з іншими пристроями.|Як зв’язатися з розробником?|Надішліть запитання, версію застосунку та iOS на адресу підтримки.|Повна політика конфіденційності (англійською)|Відгуки в App Store"
+      ],
+      "labels": [
+        "Функції",
+        "Відгуки",
+        "Допомога",
+        "Конфіденційність",
+        "Завантажити",
+        "Мова",
+        "Оригінал відгуку",
+        "Перекладений уривок",
+        "Пропозиція функції",
+        "Інші посібники (англійською)"
+      ],
+      "reviews": [
+        "Заощаджено 30 ГБ.",
+        "Застосунок не лише гарний, а й видаляє неймовірно швидко. 200 фотографій за короткий час.",
+        "У вільний час упорядковуватиму фото, наче в невеличкій грі.",
+        "Інтерфейс простий і зручний, перед очищенням є підтвердження.",
+        "Наче гортаєш альбом і відбираєш непотрібні фото. Дуже корисно.",
+        "Зручно, простий інтерфейс, швидко знаходить дублікати, щоб порівняти й видалити.",
+        "Незамінний інструмент для iPhone.",
+        "Будь ласка, додайте темний режим AMOLED. Хотілося б також округліший шрифт.",
+        "Дуже охайний застосунок, добре працює на iPhone. Знайшов багато схожих фото й дублікатів, яких не знайшли інші застосунки.",
+        "Порівнювати схожі фото та стискати фото й відео дуже зручно. Без реклами.",
+        "Велика фототека може перевантажувати, а цей застосунок робить процес простим, швидким і приємним."
+      ]
+    },
+    {
+      "id": "id",
+      "slug": "id",
+      "tag": "id",
+      "name": "Bahasa Indonesia",
+      "short": "ID",
+      "storefront": "id",
+      "text": [
+        "Pembersih dan pengatur foto untuk iPhone",
+        "Sediakan ruang untuk foto yang berarti.",
+        "Geser untuk meninjau galeri, bandingkan foto serupa, temukan file besar, dan kompres foto atau video. Periksa pilihan sebelum menghapus.",
+        "Fitur|Ulasan|Bantuan|Privasi|Unduh|Bahasa|Ulasan asli|Kutipan terjemahan|Permintaan fitur|Panduan lain (bahasa Inggris)",
+        "Atur dengan geser|Tinjau foto satu per satu dan pilih yang ingin disimpan.|Foto serupa|Bandingkan foto serupa sebelum menghapus.|Tangkapan layar dan file besar|Temukan tangkapan layar, foto dan video besar.|Kompresi foto dan video|Perkecil ukuran file di perangkat dan periksa hasilnya.|Anda yang memutuskan|Konfirmasi pilihan sebelum menghapus.|Pemrosesan di perangkat|Fungsi pengaturan dan kompresi utama berjalan di iPhone Anda.",
+        "Kata pengguna|Ulasan bintang lima pilihan dari App Store, November–Desember 2026. Pengalaman dan saran individual, bukan penilaian keseluruhan atau jaminan penghematan.|Pertanyaan umum|Apakah gratis?|Unduhan gratis; beberapa fitur lanjutan memerlukan Pro. Versi yang mendukung dapat menawarkan iklan opsional untuk kuota tambahan. Periksa ketentuan di aplikasi.|Apakah foto dihapus otomatis?|Tidak. Periksa pilihan sendiri. Jika Foto iCloud aktif, penghapusan mungkin tersinkron ke perangkat lain.|Bagaimana menghubungi pengembang?|Kirim pertanyaan, versi aplikasi dan iOS ke email dukungan.|Kebijakan privasi lengkap (bahasa Inggris)|Lihat ulasan App Store"
+      ],
+      "labels": [
+        "Fitur",
+        "Ulasan",
+        "Bantuan",
+        "Privasi",
+        "Unduh",
+        "Bahasa",
+        "Ulasan asli",
+        "Kutipan terjemahan",
+        "Permintaan fitur",
+        "Panduan lain (bahasa Inggris)"
+      ],
+      "reviews": [
+        "Hemat 30 GB.",
+        "Tidak hanya bagus, menghapus foto juga sangat cepat. Saya menghapus 200 foto dalam waktu singkat.",
+        "Saya akan mengatur foto di waktu luang seperti bermain gim kecil.",
+        "Antarmukanya sederhana dan mudah digunakan, ada konfirmasi sebelum membersihkan.",
+        "Seperti membuka album sambil menyaring foto yang tidak diinginkan. Sangat bermanfaat.",
+        "Sangat praktis, antarmuka sederhana, cepat menemukan foto duplikat untuk dibandingkan dan dihapus.",
+        "Alat wajib untuk iPhone.",
+        "Tolong tambahkan mode gelap AMOLED. Saya juga ingin font yang lebih membulat.",
+        "Sangat rapi, berfungsi baik di iPhone saya. Menemukan banyak foto serupa dan duplikat yang tidak ditemukan aplikasi lain.",
+        "Membandingkan foto serupa serta mengompres foto dan video sangat berguna. Tanpa iklan.",
+        "Mengelola galeri besar bisa membuat kewalahan; aplikasi ini membuat semuanya sederhana, cepat, dan menyenangkan."
+      ]
+    },
+    {
+      "id": "th",
+      "slug": "th",
+      "tag": "th",
+      "name": "ไทย",
+      "short": "TH",
+      "storefront": "th",
+      "text": [
+        "แอปจัดระเบียบและล้างรูปภาพสำหรับ iPhone",
+        "เพิ่มพื้นที่ให้กับรูปภาพที่สำคัญ",
+        "ปัดดูคลังภาพ เปรียบเทียบภาพคล้ายกัน ค้นหาไฟล์ขนาดใหญ่ และบีบอัดรูปภาพหรือวิดีโอ ตรวจสอบรายการก่อนลบ",
+        "ฟีเจอร์|รีวิว|ความช่วยเหลือ|ความเป็นส่วนตัว|ดาวน์โหลด|ภาษา|รีวิวต้นฉบับ|ข้อความแปลบางส่วน|คำขอฟีเจอร์|คู่มือเพิ่มเติม (ภาษาอังกฤษ)",
+        "จัดระเบียบด้วยการปัด|ดูภาพทีละภาพและเลือกภาพที่จะเก็บไว้|ภาพที่คล้ายกัน|เปรียบเทียบภาพก่อนลบ|ภาพหน้าจอและไฟล์ขนาดใหญ่|ค้นหาภาพหน้าจอ รูปภาพและวิดีโอขนาดใหญ่|บีบอัดภาพและวิดีโอ|ลดขนาดไฟล์บนอุปกรณ์และตรวจสอบผล|คุณเป็นผู้ตัดสินใจ|ยืนยันรายการก่อนลบ|ประมวลผลบนอุปกรณ์|การจัดระเบียบและการบีบอัดหลักทำงานบน iPhone ของคุณ",
+        "เสียงจากผู้ใช้|รีวิวห้าดาวที่คัดเลือกจาก App Store เดือนพฤศจิกายน–ธันวาคม 2026 เป็นประสบการณ์และข้อเสนอแนะส่วนบุคคล ไม่ใช่คะแนนรวมและไม่รับประกันพื้นที่ที่ประหยัดได้|คำถามที่พบบ่อย|ใช้ฟรีหรือไม่|ดาวน์โหลดฟรี ฟีเจอร์ขั้นสูงบางอย่างต้องใช้ Pro รุ่นที่รองรับอาจมีโฆษณาแบบสมัครใจเพื่อเพิ่มโควตา ตรวจสอบเงื่อนไขในแอป|ลบภาพโดยอัตโนมัติหรือไม่|ไม่ คุณตรวจสอบรายการเอง หากเปิดรูปภาพ iCloud การลบอาจซิงค์ไปยังอุปกรณ์อื่น|ติดต่อนักพัฒนาได้อย่างไร|ส่งคำถาม เวอร์ชันแอปและ iOS ไปยังอีเมลช่วยเหลือ|นโยบายความเป็นส่วนตัวฉบับเต็ม (ภาษาอังกฤษ)|ดูรีวิว App Store"
+      ],
+      "labels": [
+        "ฟีเจอร์",
+        "รีวิว",
+        "ความช่วยเหลือ",
+        "ความเป็นส่วนตัว",
+        "ดาวน์โหลด",
+        "ภาษา",
+        "รีวิวต้นฉบับ",
+        "ข้อความแปลบางส่วน",
+        "คำขอฟีเจอร์",
+        "คู่มือเพิ่มเติม (ภาษาอังกฤษ)"
+      ],
+      "reviews": [
+        "ประหยัดพื้นที่ 30 GB",
+        "ไม่เพียงสวย แต่ลบได้เร็วมาก ฉันลบรูป 200 รูปในเวลาไม่นาน",
+        "ฉันจะจัดรูปในเวลาว่างเหมือนเล่นเกมเล็ก ๆ",
+        "หน้าตาเรียบง่าย ใช้งานสะดวก มีให้ยืนยันก่อนล้างรูป",
+        "เหมือนเปิดดูอัลบั้มแล้วคัดรูปที่ไม่ต้องการออก มีประโยชน์มาก",
+        "ใช้สะดวก หน้าตาเรียบง่าย พบรูปซ้ำได้เร็วเพื่อเปรียบเทียบและลบ",
+        "เครื่องมือที่ต้องมีสำหรับ iPhone",
+        "โปรดเพิ่มโหมดมืด AMOLED และอยากได้แบบอักษรที่โค้งมนขึ้นด้วย",
+        "เรียบสะอาด ใช้งานดีบน iPhone ของฉัน เจอรูปคล้ายและรูปซ้ำที่แอปอื่นไม่พบมากมาย",
+        "การเปรียบเทียบรูปคล้ายและบีบอัดรูปกับวิดีโอมีประโยชน์มาก ไม่มีโฆษณา",
+        "การจัดการคลังรูปขนาดใหญ่อาจหนักใจ แอปนี้ทำให้ทุกอย่างง่าย รวดเร็ว และสนุก"
+      ]
+    },
+    {
+      "id": "vi",
+      "slug": "vi",
+      "tag": "vi",
+      "name": "Tiếng Việt",
+      "short": "VI",
+      "storefront": "vn",
+      "text": [
+        "Dọn dẹp và sắp xếp ảnh cho iPhone",
+        "Dành chỗ cho những bức ảnh quan trọng.",
+        "Vuốt để xem thư viện, so sánh ảnh tương tự, tìm tệp lớn và nén ảnh hoặc video. Kiểm tra lựa chọn trước khi xoá.",
+        "Tính năng|Đánh giá|Trợ giúp|Quyền riêng tư|Tải xuống|Ngôn ngữ|Đánh giá gốc|Trích đoạn đã dịch|Đề xuất tính năng|Hướng dẫn khác (tiếng Anh)",
+        "Sắp xếp bằng thao tác vuốt|Xem từng ảnh và chọn ảnh cần giữ.|Ảnh tương tự|So sánh các ảnh tương tự trước khi xoá.|Ảnh chụp màn hình và tệp lớn|Tìm ảnh chụp màn hình, ảnh và video có dung lượng lớn.|Nén ảnh và video|Giảm kích thước tệp trên thiết bị và kiểm tra kết quả.|Bạn quyết định|Xác nhận lựa chọn trước khi xoá.|Xử lý trên thiết bị|Các tính năng sắp xếp và nén chính hoạt động ngay trên iPhone.",
+        "Người dùng nói gì|Các đánh giá năm sao được chọn từ App Store, tháng 11–12/2026. Trải nghiệm và góp ý cá nhân, không phải điểm tổng hợp hay cam kết tiết kiệm dung lượng.|Câu hỏi thường gặp|Ứng dụng có miễn phí không?|Tải xuống miễn phí; một số tính năng nâng cao yêu cầu Pro. Phiên bản hỗ trợ có thể cung cấp quảng cáo tự chọn để nhận thêm hạn mức. Xem điều kiện hiện tại trong ứng dụng.|Ảnh có bị xoá tự động không?|Không. Bạn tự kiểm tra lựa chọn. Nếu bật Ảnh iCloud, thao tác xoá có thể đồng bộ sang thiết bị khác.|Liên hệ nhà phát triển thế nào?|Gửi câu hỏi, phiên bản ứng dụng và iOS đến email hỗ trợ.|Chính sách quyền riêng tư đầy đủ (tiếng Anh)|Đánh giá trên App Store"
+      ],
+      "labels": [
+        "Tính năng",
+        "Đánh giá",
+        "Trợ giúp",
+        "Quyền riêng tư",
+        "Tải xuống",
+        "Ngôn ngữ",
+        "Đánh giá gốc",
+        "Trích đoạn đã dịch",
+        "Đề xuất tính năng",
+        "Hướng dẫn khác (tiếng Anh)"
+      ],
+      "reviews": [
+        "Tiết kiệm 30 GB.",
+        "Không chỉ đẹp mà còn xoá cực nhanh. Tôi đã xoá 200 ảnh trong thời gian ngắn.",
+        "Tôi sẽ sắp xếp ảnh trong thời gian rảnh như chơi một trò chơi nhỏ.",
+        "Giao diện đơn giản, dễ thao tác và có xác nhận trước khi dọn dẹp.",
+        "Giống như lật album và lọc ra những ảnh không cần. Rất hữu ích.",
+        "Rất tiện, giao diện đơn giản, nhanh chóng phát hiện ảnh trùng để so sánh và xoá.",
+        "Công cụ không thể thiếu cho iPhone.",
+        "Xin thêm chế độ tối AMOLED. Tôi cũng muốn phông chữ tròn hơn.",
+        "Rất gọn gàng, chạy tốt trên iPhone của tôi. Tìm được nhiều ảnh tương tự và trùng lặp mà ứng dụng khác bỏ sót.",
+        "So sánh ảnh tương tự và nén ảnh, video rất hữu ích. Không có quảng cáo.",
+        "Quản lý thư viện ảnh lớn có thể khiến bạn choáng ngợp, ứng dụng này giúp mọi thứ đơn giản, nhanh và thú vị."
+      ]
+    },
+    {
+      "id": "ja",
+      "slug": "ja",
+      "tag": "ja-JP",
+      "name": "日本語",
+      "short": "JA",
+      "storefront": "jp",
+      "text": null,
+      "labels": [
+        "機能",
+        "レビュー",
+        "サポート",
+        "プライバシー",
+        "ダウンロード",
+        "言語"
+      ],
+      "reviews": null
+    },
+    {
+      "id": "ko",
+      "slug": "ko",
+      "tag": "ko",
+      "name": "한국어",
+      "short": "KO",
+      "storefront": "kr",
+      "text": [
+        "iPhone 사진 정리 및 클리너",
+        "소중한 사진을 위한 공간을 확보하세요.",
+        "스와이프로 사진 보관함을 검토하고, 비슷한 사진과 대용량 파일을 찾고, 사진이나 동영상을 압축하세요. 삭제 전 선택 내용을 확인할 수 있습니다.",
+        "기능|리뷰|도움말|개인정보|다운로드|언어|리뷰 원문|번역 발췌|기능 요청|더 많은 가이드 (영어)",
+        "스와이프로 정리|사진을 한 장씩 확인하고 보관할 사진을 선택하세요.|비슷한 사진|삭제 전에 비슷한 사진을 비교하세요.|스크린샷 및 대용량 파일|스크린샷과 용량이 큰 사진 및 동영상을 찾으세요.|사진·동영상 압축|기기에서 파일 크기를 줄이고 결과를 확인하세요.|직접 결정|삭제 전 선택 내용을 확인하세요.|기기 내 처리|주요 사진 정리 및 압축 기능은 iPhone에서 처리됩니다.",
+        "사용자 리뷰|2026년 11~12월 App Store 별 5개 리뷰 중 일부입니다. 개인의 경험과 제안이며 전체 평점이나 용량 절약 보장이 아닙니다.|자주 묻는 질문|무료인가요?|무료로 다운로드할 수 있으며 일부 고급 기능은 Pro가 필요합니다. 지원 버전에서는 선택형 광고로 추가 한도를 받을 수 있습니다. 현재 조건은 앱에서 확인하세요.|사진이 자동으로 삭제되나요?|아니요. 삭제할 항목을 직접 확인하세요. iCloud 사진이 켜져 있으면 다른 기기에도 삭제가 동기화될 수 있습니다.|개발자에게 어떻게 문의하나요?|문의 내용, 앱 버전, iOS 버전을 지원 이메일로 보내 주세요.|전체 개인정보 처리방침 (영어)|App Store 리뷰"
+      ],
+      "labels": [
+        "기능",
+        "리뷰",
+        "도움말",
+        "개인정보",
+        "다운로드",
+        "언어",
+        "리뷰 원문",
+        "번역 발췌",
+        "기능 요청",
+        "더 많은 가이드 (영어)"
+      ],
+      "reviews": [
+        "30GB를 절약했습니다.",
+        "예쁘기만 한 것이 아니라 삭제도 정말 빠릅니다. 짧은 시간에 200장을 삭제했어요.",
+        "여가 시간에 작은 게임처럼 사진을 정리할 거예요.",
+        "인터페이스가 간결하고 조작하기 쉬우며 정리 전에 확인 안내가 있습니다.",
+        "앨범을 넘기듯 필요 없는 사진을 골라낼 수 있어 정말 유용합니다.",
+        "편리하고 인터페이스가 간결합니다. 중복 사진을 빠르게 찾아 비교하고 삭제할 수 있어요.",
+        "iPhone 필수 도구.",
+        "AMOLED 다크 모드를 추가해 주세요. 더 둥근 글꼴도 원합니다.",
+        "아주 깔끔하고 제 iPhone에서 잘 작동합니다. 다른 앱에서 찾지 못한 유사 사진과 중복 사진을 많이 찾았어요.",
+        "비슷한 사진 비교와 사진·동영상 압축이 정말 유용합니다. 광고가 없어요.",
+        "대용량 사진 보관함 관리는 벅찰 수 있지만 이 앱은 모든 과정을 쉽고 빠르고 즐겁게 만들어 줍니다."
+      ]
+    },
+    {
+      "id": "zh-Hans",
+      "slug": "zh-CN",
+      "tag": "zh-CN",
+      "name": "简体中文",
+      "short": "简中",
+      "storefront": "cn",
+      "text": null,
+      "labels": [
+        "功能",
+        "评价",
+        "帮助",
+        "隐私",
+        "下载",
+        "语言"
+      ],
+      "reviews": null
+    },
+    {
+      "id": "zh-Hant",
+      "slug": "zh-TW",
+      "tag": "zh-Hant",
+      "name": "繁體中文",
+      "short": "繁中",
+      "storefront": "tw",
+      "text": [
+        "iPhone 照片清理與相簿整理工具",
+        "為重要的照片留下更多空間。",
+        "滑動檢視相簿、比較相似照片、找出大型檔案，並壓縮照片或影片。刪除前可以再次確認選擇。",
+        "功能|使用者評價|協助|隱私權|下載|語言|評論原文|翻譯節錄|功能建議|更多指南（英文）",
+        "滑動整理|逐張檢視照片，選擇要保留的內容。|相似照片|刪除前比較相似照片。|螢幕截圖與大型檔案|找出螢幕截圖、較大的照片和影片。|照片與影片壓縮|在裝置上縮小檔案並檢查結果。|由你決定|刪除前再次確認選擇。|裝置端處理|主要相簿整理及壓縮功能皆在 iPhone 上處理。",
+        "使用者怎麼說|2026 年 11 至 12 月 App Store 精選五星評價，包含個人使用體驗與建議，並非整體評分或保證可節省的容量。|常見問題|可以免費使用嗎？|免費下載；部分進階功能須使用 Pro。支援的版本可能提供自願觀看廣告以取得額外額度的選項。實際規則請以 App 內顯示為準。|照片會自動刪除嗎？|不會。請自行檢查待刪除項目。若已啟用 iCloud 照片，刪除操作可能同步至其他裝置。|如何聯絡開發者？|請將問題、App 版本與 iOS 版本寄至支援信箱。|完整隱私權政策（英文）|查看 App Store 評價"
+      ],
+      "labels": [
+        "功能",
+        "使用者評價",
+        "協助",
+        "隱私權",
+        "下載",
+        "語言",
+        "評論原文",
+        "翻譯節錄",
+        "功能建議",
+        "更多指南（英文）"
+      ],
+      "reviews": [
+        "節省了 30GB。",
+        "不僅好看，還可以做到神速刪，一會兒刪掉 200 張。",
+        "我將在空閒時間當小遊戲一樣來整理。",
+        "介面簡潔好操作，清理前有確認提示。",
+        "像翻看相簿一樣，篩選出不要的照片，很有意義。",
+        "挺好用的，介面簡潔，快速識別到重複照片，直接對比刪除。",
+        "蘋果手機必備工具。",
+        "請添加 AMOLED 深色模式。我還希望有更圓潤的字體。",
+        "很清爽，在我的 iPhone 上運作良好。找到許多其他 App 沒找到的相似和重複照片。",
+        "智慧整理對比相似圖，壓縮照片節省空間也可以壓縮影片真的非常好用。無廣告。",
+        "管理大型相簿可能令人不知所措，這款 App 讓整個過程簡單、快速且愉快。"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review-us-dennis-t1313",
+      "name": "DennisT1313",
+      "region": "US",
+      "version": "1.7",
+      "link": "https://apps.apple.com/us/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "en",
+      "title": "Get out of the iCloud \"red zone\"",
+      "body": "This gem will quickly help you free up space, it helped me get out of the iCloud \"red zone\".\n30GB saved.\nThank you! 🙏",
+      "feature": false
+    },
+    {
+      "id": "review-cn-lanbaoshi-521521",
+      "name": "蓝宝石 521521",
+      "region": "CN",
+      "version": "1.7",
+      "link": "https://apps.apple.com/cn/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "zh-CN",
+      "title": "你是懂审美的",
+      "body": "我的手机里面有16000多张照片，其中得有10000张左右是要删除了。但看到4年时间存下来的大多是无意义的照片又不知道从哪里删起。在xhs上突然刷到作者，就赶紧下载去用，真的太符合我的审美需求了，不仅好看，还可以做到神速删，一会删掉200张，照这速度，我没几天就可以把图库清理干净，再也不要没意义的照片了",
+      "feature": false
+    },
+    {
+      "id": "review-my-miaomiao-0519",
+      "name": "妙妙 0519",
+      "region": "MY",
+      "version": "1.7",
+      "link": "https://apps.apple.com/my/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "zh-CN",
+      "title": "终于不用为整理相册发愁了！",
+      "body": "手机里的照片越积越多，每次想整理都懒得整理嗯🥹这个软件真的很实用，界面简洁舒服，操作起来也很方便，让原本很麻烦的照片整理变得轻松，我将在空余时间当小游戏一样来整理😽希望开发者继续保持，值得五星推荐！",
+      "feature": false
+    },
+    {
+      "id": "review-cn-cecilia-nn",
+      "name": "Cecilia’nn",
+      "region": "CN",
+      "version": "1.6",
+      "link": "https://apps.apple.com/cn/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "zh-CN",
+      "title": "相册操作简单快车",
+      "body": "这款相册清理 App 太实用了，能快速识别重复照片和视频，一键释放手机空间。界面简洁好操作，清理前有确认提示，不用担心误删，内存焦虑终于缓解了。",
+      "feature": false
+    },
+    {
+      "id": "review-cn-jimmy-huang",
+      "name": "Jimmy-Huang_",
+      "region": "CN",
+      "version": "1.6",
+      "link": "https://apps.apple.com/cn/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "zh-CN",
+      "title": "清理照片很好用",
+      "body": "像翻看相册一样，筛选出不要的照片，很有意义",
+      "feature": false
+    },
+    {
+      "id": "review-cn-apr-16th",
+      "name": "Apr.16th",
+      "region": "CN",
+      "version": "1.7",
+      "link": "https://apps.apple.com/cn/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "zh-CN",
+      "title": "方便",
+      "body": "挺好用的，界面简洁，快速识别到重复照片，直接对比删除",
+      "feature": false
+    },
+    {
+      "id": "review-cn-eleven-gt",
+      "name": "eleven_gt",
+      "region": "CN",
+      "version": "1.6",
+      "link": "https://apps.apple.com/cn/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "zh-CN",
+      "title": "好用的相册整理软件",
+      "body": "苹果手机必备工具",
+      "feature": false
+    },
+    {
+      "id": "review-us-calm-little-bear",
+      "name": "Calm Little Bear",
+      "region": "US",
+      "version": "1.7",
+      "link": "https://apps.apple.com/us/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "en",
+      "title": "Please add an AMOLED dark mode.",
+      "body": "I'd also like a more rounded font. Thanks !",
+      "feature": true
+    },
+    {
+      "id": "review-us-anthony-faria",
+      "name": "Anthony Faria",
+      "region": "US",
+      "version": "1.5",
+      "link": "https://apps.apple.com/us/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "en",
+      "title": "Great app",
+      "body": "Super clean, works well on my iPhone. Caught a bunch of similar photos and duplicates other apps didn’t",
+      "feature": false
+    },
+    {
+      "id": "review-us-mkshdudn723",
+      "name": "mkshdudn723",
+      "region": "US",
+      "version": "1.4",
+      "link": "https://apps.apple.com/us/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "zh-CN",
+      "body": "智能整理比对相似图，压缩照片节省空间也可以压缩视频真的非常好用。无广告",
+      "feature": false
+    },
+    {
+      "id": "review-rs-alekajlo",
+      "name": "Alekajlo",
+      "region": "RS",
+      "version": null,
+      "link": "https://apps.apple.com/rs/app/lumokeep-photo-cleaner/id6811507307#productRatings",
+      "lang": "en",
+      "title": "Excellent Photo Cleaner",
+      "body": "LumoKeep is exactly the kind of app photo lovers have been waiting for. Managing a large photo library can quickly become overwhelming, and this app makes the whole process simple, fast, and enjoyable. Everything feels intuitive.",
+      "feature": false
+    }
+  ],
+  "existing": [
+    "en",
+    "zh-Hans",
+    "ja"
+  ],
+  "updated": "2026-12-18"
+}
