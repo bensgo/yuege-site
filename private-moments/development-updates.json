@@ -310,50 +310,50 @@
     {
       "id": "FEATURE-010",
       "type": "feature",
-      "status": "planned",
+      "status": "released",
       "title": {
         "en": "Grid and list views for folders and albums",
         "zh-CN": "文件夹与相册支持网格和列表视图"
       },
       "summary": {
-        "en": "Plan to add a grid/list view switch when browsing folders and albums, with the selected layout remembered for future visits.",
-        "zh-CN": "计划在浏览文件夹与相册时增加网格／列表视图切换，并记住上次选择的布局，方便按封面查找或按名称管理。"
+        "en": "Grid and list views are now available when browsing folders and albums, with the selected layout remembered for future visits.",
+        "zh-CN": "文件夹与相册已支持网格／列表视图切换，并记住上次选择的布局，方便按封面查找或按名称管理。"
       },
       "details": {
-        "en": "Planned. The target version and release date are not yet determined.",
-        "zh-CN": "已列入计划，目标版本与上线时间待定。"
+        "en": "Implemented and released.",
+        "zh-CN": "已实现并上线。"
       },
-      "updatedAt": "2026-10-26",
+      "updatedAt": "2026-12-21",
       "releaseVersion": null,
-      "releaseStatus": "planned",
+      "releaseStatus": "released",
       "releaseLabel": {
-        "en": "Planned",
-        "zh-CN": "计划中"
+        "en": "Released",
+        "zh-CN": "已上线"
       },
       "sortOrder": 10
     },
     {
       "id": "FEATURE-009",
       "type": "feature",
-      "status": "planned",
+      "status": "released",
       "title": {
         "en": "Option to hide the Recent Photos tab",
         "zh-CN": "支持隐藏最近照片标签页"
       },
       "summary": {
-        "en": "Plan to add a Show Recent Photos setting, enabled by default. Turning it off will hide the entire tab and open Albums instead, without deleting any photos.",
-        "zh-CN": "计划增加「显示最近照片」开关，默认开启；关闭后隐藏整个最近照片标签页并切换到相册，不会删除任何照片。"
+        "en": "The Show Recent Photos setting is now available, enabled by default. Turning it off hides the entire tab and opens Albums instead, without deleting any photos.",
+        "zh-CN": "已支持「显示最近照片」开关，默认开启；关闭后隐藏整个最近照片标签页并切换到相册，不会删除任何照片。"
       },
       "details": {
-        "en": "Planned. The target version and release date are not yet determined.",
-        "zh-CN": "已列入计划，目标版本与上线时间待定。"
+        "en": "Implemented and released.",
+        "zh-CN": "已实现并上线。"
       },
-      "updatedAt": "2026-10-26",
+      "updatedAt": "2026-12-21",
       "releaseVersion": null,
-      "releaseStatus": "planned",
+      "releaseStatus": "released",
       "releaseLabel": {
-        "en": "Planned",
-        "zh-CN": "计划中"
+        "en": "Released",
+        "zh-CN": "已上线"
       },
       "sortOrder": 20
     },
@@ -410,26 +410,26 @@
     {
       "id": "FEATURE-006",
       "type": "feature",
-      "status": "in_progress",
+      "status": "planned",
       "title": {
         "en": "Flexible PIN length for Decoy Vaults",
         "zh-CN": "伪装保险箱支持自定义 PIN 位数"
       },
       "summary": {
-        "en": "Based on user feedback requesting a 4-digit Decoy Vault PIN instead of a mandatory 6-digit PIN, version 1.9 is being developed to remove the fixed 6-digit requirement and allow PINs of different lengths, including 4 digits, without a fixed length limit.",
-        "zh-CN": "收到用户反馈，希望伪装保险箱可以设置 4 位 PIN，而不是强制 6 位。1.9 版本正在开发中，将取消固定 6 位 PIN 的要求，支持包括 4 位在内的自定义 PIN 位数，不再限制固定长度。"
+        "en": "Plan to support flexible PIN lengths for Decoy Vaults, including 4-digit PINs, instead of requiring exactly 6 digits.",
+        "zh-CN": "计划取消伪装保险箱固定 6 位 PIN 的要求，支持包括 4 位在内的自定义 PIN 位数。"
       },
       "details": {
-        "en": "In development for version 1.9.",
-        "zh-CN": "预计在 1.9 版本实现，目前开发中。"
+        "en": "Planned. The target version and release date are not yet determined.",
+        "zh-CN": "已列入计划，目标版本与上线时间待定。"
       },
-      "updatedAt": "2026-10-22",
-      "releaseVersion": "1.9",
+      "updatedAt": "2026-12-21",
+      "releaseVersion": null,
       "sortOrder": 50,
-      "releaseStatus": "in_development",
+      "releaseStatus": "planned",
       "releaseLabel": {
-        "en": "Target version: 1.9 (In Development)",
-        "zh-CN": "目标版本：1.9（开发中）"
+        "en": "Planned",
+        "zh-CN": "计划中"
       }
     },
     {
