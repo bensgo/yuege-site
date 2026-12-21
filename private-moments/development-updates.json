@@ -8,6 +8,31 @@
   },
   "items": [
     {
+      "id": "FEATURE-016",
+      "type": "feature",
+      "status": "planned",
+      "title": {
+        "en": "Option to allow screen mirroring and casting",
+        "zh-CN": "支持关闭屏幕镜像／投屏保护"
+      },
+      "summary": {
+        "en": "Plan to offer an optional setting to allow displaying photos, videos and important documents from Hide Photos on an external screen without exporting and transferring files.",
+        "zh-CN": "计划增加可选设置，允许用户在外部屏幕直接展示 Hide Photos 内的照片、视频和重要文档，无需反复导出或传输文件。"
+      },
+      "details": {
+        "en": "Screen mirroring protection will remain enabled by default. Disabling it will require a clear privacy warning. Technical feasibility and iOS limitations will be reviewed before implementation; the release date is not yet determined.",
+        "zh-CN": "默认保持屏幕镜像保护开启。用户主动关闭时将显示隐私风险提示。实现前需评估 iOS 系统限制与技术可行性，目标版本和上线时间待定。"
+      },
+      "updatedAt": "2026-12-21",
+      "releaseVersion": null,
+      "releaseStatus": "planned",
+      "releaseLabel": {
+        "en": "Planned",
+        "zh-CN": "计划中"
+      },
+      "sortOrder": 0
+    },
+    {
       "id": "BUG-007",
       "type": "bug",
       "status": "received",
