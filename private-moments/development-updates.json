@@ -1,12 +1,37 @@
 {
   "schemaVersion": 1,
   "app": "hide-photos",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-21",
   "privacyNote": {
     "en": "Only development updates are shown here. Private feedback and personal information are never published.",
     "zh-CN": "这里只展示问题修复与功能开发进度，不会公开用户反馈或个人信息。"
   },
   "items": [
+    {
+      "id": "BUG-007",
+      "type": "bug",
+      "status": "received",
+      "title": {
+        "en": "Enable copy and paste in the feedback description field",
+        "zh-CN": "修复反馈描述输入框无法复制和粘贴的问题"
+      },
+      "summary": {
+        "en": "Users reported that the description field on the Feedback page does not allow copying or pasting text, requiring manual entry. We have recorded this usability issue for investigation and a fix.",
+        "zh-CN": "收到用户反馈：在「反馈」页面，描述输入框无法复制或粘贴文字，只能手动输入。已记录该问题，待排查并修复。"
+      },
+      "details": {
+        "en": "Planned fix: restore standard text selection, copy, paste and editing actions in the feedback description field. The release version and date are not confirmed.",
+        "zh-CN": "修复目标：恢复反馈描述输入框的文本选择、复制、粘贴及正常编辑功能。修复版本和上线日期待定。"
+      },
+      "updatedAt": "2026-12-21",
+      "releaseVersion": null,
+      "releaseStatus": "received",
+      "releaseLabel": {
+        "en": "Feedback Received",
+        "zh-CN": "已收到反馈"
+      },
+      "sortOrder": 0
+    },
     {
       "id": "FEATURE-013",
       "type": "feature",
