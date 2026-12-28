@@ -1,12 +1,37 @@
 {
   "schemaVersion": 1,
   "app": "hide-photos",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "privacyNote": {
     "en": "Only development updates are shown here. Private feedback and personal information are never published.",
     "zh-CN": "这里只展示问题修复与功能开发进度，不会公开用户反馈或个人信息。"
   },
   "items": [
+    {
+      "id": "BUG-008",
+      "type": "bug",
+      "status": "fixed_pending_release",
+      "title": {
+        "en": "Fix slow or interrupted iCloud video uploads",
+        "zh-CN": "修复 iCloud 大视频上传缓慢、同步中断等问题"
+      },
+      "summary": {
+        "en": "Improvements address slow uploads of large videos to iCloud and unexpected interruptions during iCloud synchronization.",
+        "zh-CN": "针对 iCloud 大视频上传缓慢、上传过程中断及同步无法正常继续等问题进行了修复和优化。"
+      },
+      "details": {
+        "en": "The fixes are pending release and subject to App Store review. Thank you for your patience while the update is reviewed.",
+        "zh-CN": "修复版本待上线，仍需通过 App Store 审核。感谢您的耐心等待。"
+      },
+      "updatedAt": "2026-12-28",
+      "releaseVersion": null,
+      "releaseStatus": "pending_release",
+      "releaseLabel": {
+        "en": "Fixed · Pending Release",
+        "zh-CN": "已修复 · 待上线"
+      },
+      "sortOrder": 0
+    },
     {
       "id": "FEATURE-016",
       "type": "feature",
