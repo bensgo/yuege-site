@@ -1,12 +1,37 @@
 {
   "schemaVersion": 1,
   "app": "hide-photos",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-01",
   "privacyNote": {
     "en": "Only development updates are shown here. Private feedback and personal information are never published.",
     "zh-CN": "这里只展示问题修复与功能开发进度，不会公开用户反馈或个人信息。"
   },
   "items": [
+    {
+      "id": "FEATURE-017",
+      "type": "feature",
+      "status": "planned",
+      "title": {
+        "en": "Improved sorting for albums, folders and Recent Photos",
+        "zh-CN": "优化相册、文件夹与最近照片的排序功能"
+      },
+      "summary": {
+        "en": "Plan to expand sorting by file name and date, improve custom ordering in albums, and support drag-to-reorder in folders.",
+        "zh-CN": "计划完善按文件名称和日期排序的功能，优化相册自定义排序，并支持文件夹内拖动调整顺序。"
+      },
+      "details": {
+        "en": "Sorting options will be easier to access, with saved custom orders and improved compatibility with iCloud encrypted sync and backup restoration. The target version and release date are not yet determined.",
+        "zh-CN": "优化排序入口，支持保存自定义顺序，并完善与 iCloud 加密同步及备份恢复的兼容性。目标版本与上线时间待定。"
+      },
+      "updatedAt": "2027-01-01",
+      "releaseVersion": null,
+      "releaseStatus": "planned",
+      "releaseLabel": {
+        "en": "Planned",
+        "zh-CN": "计划中"
+      },
+      "sortOrder": 0
+    },
     {
       "id": "BUG-008",
       "type": "bug",
